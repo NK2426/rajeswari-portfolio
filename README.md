@@ -2,36 +2,37 @@
 
 Personal portfolio for **Rajeswari Govindhan**: finance, project governance, analytics and people operations, tailored to an Associate Lead role in Sustainability (GBS, Bengaluru).
 
-It's a static site in plain HTML, CSS and JavaScript, with no build step.
+Built with Next.js (App Router), TypeScript and Framer Motion, using the "Neural insight" design. It's exported as a static site for GitHub Pages.
 
-## Themes
+## Motion
 
-The pill in the nav switches between five designs. The choice is remembered in `localStorage`.
+- Interactive neural-network background whose links reach toward the cursor
+- Masked word-by-word heading reveals and a cycling typed line
+- Tilt cards with a pointer spotlight, magnetic buttons and a cursor glow
+- Count-up KPIs, growing budget and timeline bars, and a scroll-linked experience rail
+- Competency marquee that speeds up and skews with scroll velocity
+- Scroll progress bar, auto-hiding nav with active-section pill, and a streaming "Ask Raji" chat
 
-| Theme | Feel |
-|---|---|
-| Hybrid (default) | Faint data-network background with the dashboard panels |
-| Neural insight | Centred hero, glass cards, network background |
-| Command center | PMO dashboard on a grid, crisp corners |
-| Ask Raji | Chat-style dark theme with purple and teal accents |
-| Data bloom | Light theme with a serif font and a sustainability feel |
+Visitors who have *reduce motion* turned on in their OS get a static version.
 
-Motion is deliberately restrained. Bars, the timeline and the counters animate once as they scroll into view, and the intro line types once. Visitors with *reduce motion* turned on in their OS see no animation.
+## Develop
+
+```powershell
+npm install
+npm run dev        # http://localhost:3100
+npm run build      # static output in /out
+```
+
+All copy lives in `lib/content.ts`.
 
 ## Before publishing: confirm with Raji
 
 - Replace the `[Add: …]` placeholders in the case studies with real figures.
-- Review the "Ask Raji" answers in `js/main.js` so they're in her own voice.
+- Review the "Ask Raji" answers (`QA` in `lib/content.ts`) so they're in her own voice.
 - The budget and fund charts are illustrative. Keep the "illustrative" labels unless they're replaced with real numbers.
 
-## Run locally
+## Deploy
 
-```powershell
-python -m http.server 8080
-```
-
-Then open http://localhost:8080.
-
-## Deploy (GitHub Pages)
-
-Push to `main` on the `nk2426` account, then go to **Settings → Pages → Deploy from branch → main / root**.
+`.github/workflows/deploy.yml` builds and publishes on every push to `main`.
+One-time setup: in the GitHub repo go to **Settings → Pages → Source: GitHub Actions**.
+The site will then be at `https://nk2426.github.io/raji-portfolio/`.
