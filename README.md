@@ -36,4 +36,4 @@ All copy lives in `lib/content.ts`.
 
 `.github/workflows/deploy.yml` builds and publishes on every push to `main`.
 One-time setup: in the GitHub repo go to **Settings → Pages → Source: GitHub Actions**.
-The site will then be at `https://nk2426.github.io/raji-portfolio/`.
+The site will then be at `https://nk2426.github.io/rajeswari-portfolio/`.
