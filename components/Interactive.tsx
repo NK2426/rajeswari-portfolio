@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { motion, AnimatePresence, useReducedMotion, useScroll, useTransform, type MotionValue } from "framer-motion";
-import { NAV, SECTIONS, TYPED, QA, CHAPTERS } from "@/lib/content";
+import { NAV, SECTIONS, TYPED, QA, CHAPTERS, DOCS } from "@/lib/content";
 import { DrawLine } from "./Motion";
 
 /** Renders **bold** markers as <b>. */
@@ -35,6 +35,7 @@ export function Nav() {
       <nav>
         {NAV.map(n => <a key={n.id} href={`#${n.id}`} className={active === n.id ? "active" : ""}>{n.label}</a>)}
       </nav>
+      <a className="nav-dl" href={DOCS.resume.href} download>Resume <span aria-hidden="true">↓</span></a>
       <a className="cta" href="#contact">Contact</a>
     </header>
   );
@@ -151,17 +152,48 @@ function Bars() {
     </div>
   );
 }
+// What she'd connect for the Sustainability team; the hub is the PMO role itself.
+const NET_NODES: { x: number; y: number; label: string; sub: string; dy: number }[] = [
+  { x: 42, y: 62, label: "Budgets", sub: "accruals · month-end", dy: -12 },
+  { x: 128, y: 30, label: "Fund tracking", sub: "utilisation", dy: -12 },
+  { x: 214, y: 66, label: "Risk register", sub: "early escalation", dy: -12 },
+  { x: 86, y: 142, label: "Data quality", sub: "validated inputs", dy: 18 },
+  { x: 186, y: 158, label: "Reporting", sub: "decision papers", dy: 18 },
+  { x: 270, y: 124, label: "Decision log", sub: "clear owners", dy: 18 },
+];
+const HUB = { x: 152, y: 98 };
+const NET_EDGES = [[0, 1], [1, 2], [0, 3], [3, 4], [4, 5], [2, 5]];
+
 function Network() {
-  const n = [[40, 60], [120, 30], [200, 70], [90, 130], [180, 150], [260, 120], [150, 95]];
-  const e = [[0, 1], [1, 2], [0, 3], [3, 6], [6, 1], [6, 4], [4, 5], [2, 5], [6, 2], [3, 4]];
+  const reduce = useReducedMotion();
   return (
-    <svg className="mininet" viewBox="0 0 300 180">
-      {e.map(([a, b], i) => (
-        <motion.line key={i} x1={n[a][0]} y1={n[a][1]} x2={n[b][0]} y2={n[b][1]} initial={{ pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ delay: 0.1 + i * 0.07, duration: 0.5 }} />
+    <svg className="mininet" viewBox="0 0 310 200">
+      {NET_EDGES.map(([a, b], i) => (
+        <motion.line key={`e${i}`} x1={NET_NODES[a].x} y1={NET_NODES[a].y} x2={NET_NODES[b].x} y2={NET_NODES[b].y} className="ring-edge"
+          initial={{ pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ delay: 0.1 + i * 0.07, duration: 0.5 }} />
       ))}
-      {n.map(([x, y], i) => (
-        <motion.circle key={i} cx={x} cy={y} r={i === 6 ? 9 : 5} initial={{ scale: 0 }} animate={{ scale: 1 }} transition={{ delay: 0.3 + i * 0.07, type: "spring" }} className={i === 6 ? "hub" : ""} />
+      {NET_NODES.map((nd, i) => (
+        <motion.line key={`s${i}`} x1={HUB.x} y1={HUB.y} x2={nd.x} y2={nd.y} className="spoke"
+          initial={{ pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ delay: 0.35 + i * 0.07, duration: 0.5 }} />
       ))}
+      {!reduce && NET_NODES.map((nd, i) => (
+        <circle key={`p${i}`} r="2.2" className="net-pulse">
+          <animateMotion dur={`${1.6 + (i % 3) * 0.4}s`} repeatCount="indefinite" begin={`${0.9 + i * 0.25}s`} path={`M${nd.x},${nd.y} L${HUB.x},${HUB.y}`} />
+        </circle>
+      ))}
+      {NET_NODES.map((nd, i) => (
+        <motion.g key={nd.label} initial={{ opacity: 0, scale: 0.6 }} animate={{ opacity: 1, scale: 1 }}
+          transition={{ delay: 0.4 + i * 0.08, type: "spring" }} style={{ transformOrigin: `${nd.x}px ${nd.y}px` }}>
+          <circle cx={nd.x} cy={nd.y} r="5" />
+          <text x={nd.x} y={nd.y + nd.dy} textAnchor="middle" className="net-l">{nd.label}</text>
+          <text x={nd.x} y={nd.y + nd.dy + (nd.dy < 0 ? -8.5 : 8.5)} textAnchor="middle" className="net-s">{nd.sub}</text>
+        </motion.g>
+      ))}
+      <motion.g initial={{ scale: 0 }} animate={{ scale: 1 }} transition={{ delay: 0.25, type: "spring" }} style={{ transformOrigin: `${HUB.x}px ${HUB.y}px` }}>
+        {!reduce && <circle cx={HUB.x} cy={HUB.y} r="17" className="hub-ring" />}
+        <circle cx={HUB.x} cy={HUB.y} r="17" className="hub" />
+        <text x={HUB.x} y={HUB.y + 2.5} textAnchor="middle" className="net-hub">PMO</text>
+      </motion.g>
     </svg>
   );
 }

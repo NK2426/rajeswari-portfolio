@@ -3,14 +3,14 @@ import SkillNetwork from "@/components/SkillNetwork";
 import { Scramble, Reveal, ScanCard, Odometer, GrowBar, ColumnBar } from "@/components/Motion";
 import { Nav, SideDots, Typed, Story, Timeline, TimelineNode, CaseStack, AskRaji, Rich } from "@/components/Interactive";
 import {
-  KPIS, FUND, BRING, JOBS, CASES, BVSA, CADENCE, PLAN, SKILLS, GROWING, EDUCATION, CONTACT,
+  KPIS, FUND, BRING, JOBS, CASES, BVSA, CADENCE, PLAN, SKILLS, GROWING, EDUCATION, CONTACT, DOCS,
 } from "@/lib/content";
 
 function Head({ eyebrow, title, grad, sub }: { eyebrow: string; title: string; grad?: string; sub?: string }) {
   return (
     <div className="head">
       <Reveal variant="fade"><span className="eyebrow">{eyebrow}</span></Reveal>
-      <Scramble text={title} grad={grad} />
+      <Reveal delay={0.08}><h2>{title}{grad && <> <span className="grad">{grad}</span></>}</h2></Reveal>
       {sub && <Reveal delay={0.2}><p>{sub}</p></Reveal>}
     </div>
   );
@@ -36,7 +36,7 @@ export default function Page() {
             <Reveal delay={1.8}>
               <div className="btns">
                 <a className="btn primary" href="#cases">View case studies →</a>
-                <a className="btn ghost" href="#contact">Get in touch</a>
+                <a className="btn ghost" href={DOCS.resume.href} download>Download resume ↓</a>
               </div>
             </Reveal>
           </div>
@@ -190,11 +190,20 @@ export default function Page() {
         <section className="block wrap contact" id="contact">
           <ScanCard>
             <span className="eyebrow">08 · Contact</span>
-            <Scramble text="Let's make sustainability work" grad="visible." />
+            <h2>Let&apos;s make sustainability work <span className="grad">visible.</span></h2>
             <p>I&apos;m open to Associate Lead roles in Sustainability, PMO and FP&amp;A in Bengaluru.</p>
             <div className="btns">
               <a className="btn primary" href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
               <a className="btn ghost" href={CONTACT.linkedin} target="_blank" rel="noopener">LinkedIn ↗</a>
+            </div>
+            <div className="docs">
+              {[DOCS.resume, DOCS.cover].map((d, i) => (
+                <a key={d.href} className="doc" href={d.href} download>
+                  <span className="doc-ic" aria-hidden="true"><i /><i /><i /></span>
+                  <span className="doc-t"><b>{i === 0 ? "Resume" : "Cover letter"}</b><small>{d.meta}</small></span>
+                  <span className="doc-dl" aria-hidden="true">↓</span>
+                </a>
+              ))}
             </div>
             <p className="sign">Rajeswari Govindhan</p>
           </ScanCard>
