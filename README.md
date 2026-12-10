@@ -7,7 +7,7 @@ Built with Next.js (App Router), TypeScript and Framer Motion, using the "Neural
 ## Motion
 
 - Interactive neural-network background whose links reach toward the cursor (kept from the mockup)
-- "RG" monogram made of network nodes that assemble on load and scatter from the mouse
+- Hero skills network made of particles (the RG monogram effect): they fly in, form the Finance, Governance and Analytics clusters, drift, and scatter from the mouse; plus travelling pulses, hover focus and a rotating achievements ticker
 - Headings that decode from random characters, and a cycling typed line
 - Cards with a scan line on reveal and a tracing border on hover
 - Odometer KPIs, a sticky "My path" story, a two-sided timeline that draws itself, and stacking case-study cards
@@ -34,6 +34,8 @@ All copy lives in `lib/content.ts`.
 
 ## Deploy
 
-`.github/workflows/deploy.yml` builds and publishes on every push to `main`.
+Netlify: `netlify.toml` builds and publishes `out/` (live at https://rajeswari-govindan-portfolio.netlify.app).
+
+GitHub Pages (optional): `.github/workflows/deploy.yml` builds and publishes on every push to `main`.
 One-time setup: in the GitHub repo go to **Settings → Pages → Source: GitHub Actions**.
 The site will then be at `https://nk2426.github.io/rajeswari-portfolio/`.

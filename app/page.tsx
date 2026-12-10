@@ -1,5 +1,5 @@
 import NeuralBackground from "@/components/NeuralBackground";
-import ParticleMonogram from "@/components/ParticleMonogram";
+import SkillNetwork from "@/components/SkillNetwork";
 import { Scramble, Reveal, ScanCard, Odometer, GrowBar, ColumnBar } from "@/components/Motion";
 import { Nav, SideDots, Typed, Story, Timeline, TimelineNode, CaseStack, AskRaji, Rich } from "@/components/Interactive";
 import {
@@ -43,8 +43,8 @@ export default function Page() {
           <Reveal className="hero-visual" variant="fade" delay={0.3}>
             <div className="hud">
               <span className="c tl" /><span className="c tr" /><span className="c bl" /><span className="c br" />
-              <ParticleMonogram />
-              <div className="hud-l"><span>RG · 20 yrs</span><span>ledger → people → planet</span></div>
+              <span className="hud-t">Skills network · hover a cluster</span>
+              <SkillNetwork />
             </div>
           </Reveal>
           <a className="scroll-cue" href="#path" aria-label="Scroll to my path"><i /></a>

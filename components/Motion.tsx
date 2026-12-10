@@ -15,12 +15,17 @@ export function Scramble({ text, grad = "", as = "h2", className, onMount = fals
   const inView = useInView(ref, { once: true, amount: 0.5 });
   const reduce = useReducedMotion();
   const [out, setOut] = useState(full);
-  const [started, setStarted] = useState(false);
+  const [visible, setVisible] = useState(false);
+  // A ref, not state: changing state here would re-run this effect and its cleanup
+  // would cancel the animation after one frame, leaving the text scrambled.
+  const running = useRef(false);
 
   useEffect(() => {
-    if (reduce || !(onMount || inView) || started) return;
-    setStarted(true);
-    let raf = 0;
+    if (reduce) { setOut(full); setVisible(true); return; }
+    if (!(onMount || inView) || running.current) return;
+    running.current = true;
+    setVisible(true);
+    let raf = 0, finished = false;
     const t0 = performance.now() + delay * 1000;
     const dur = (500 + full.length * 28) / speed;
     const tick = (now: number) => {
@@ -28,13 +33,18 @@ export function Scramble({ text, grad = "", as = "h2", className, onMount = fals
       const done = Math.floor(p * full.length);
       setOut(full.split("").map((ch, i) => (ch === " " || i < done ? ch : GLYPHS[(Math.random() * GLYPHS.length) | 0])).join(""));
       if (p < 1) raf = requestAnimationFrame(tick);
+      else { finished = true; setOut(full); }
     };
     raf = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(raf);
-  }, [inView, onMount, reduce, started, full, delay, speed]);
+    return () => {
+      cancelAnimationFrame(raf);
+      // Interrupted (e.g. React re-mount in dev): show the real text and allow a restart.
+      if (!finished) { setOut(full); running.current = false; }
+    };
+  }, [inView, onMount, reduce, full, delay, speed]);
 
   const Tag = as as "h2";
-  const hidden = !reduce && !started;
+  const hidden = !reduce && !visible;
   const head = out.slice(0, text.length), tail = grad ? out.slice(text.length + 1) : "";
   return (
     <Tag ref={ref as React.RefObject<HTMLHeadingElement>} className={`scramble ${className ?? ""}`} aria-label={full} style={{ opacity: hidden ? 0 : 1 }}>

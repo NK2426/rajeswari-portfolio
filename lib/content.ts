@@ -12,6 +12,23 @@ export const TYPED = [
   "> output: structure, clarity and on-budget delivery.",
 ];
 
+// Skills network in the hero: three clusters joined to a central hub.
+export const SKILL_GRAPH = [
+  { name: "Finance", color: "#2dd4bf", skills: ["Budgeting", "Reconciliation", "Internal audit", "Variance analysis"] },
+  { name: "Governance", color: "#60a5fa", skills: ["KPI tracking", "Risk and compliance", "SOPs and records", "Stakeholders"] },
+  { name: "Analytics", color: "#a78bfa", skills: ["Advanced Excel", "IBM Cognos", "UKG · HiBOB", "Leadership reports"] },
+];
+
+// Rotating achievements, all taken from the resume.
+export const ACHIEVEMENTS = [
+  "Leads the regional annual reward cycle",
+  "Supervised ISO and SEZ audits",
+  "Supported benefits and records through an acquisition",
+  "7 years of budgets, reconciliations and internal audit",
+  "Trained managers and HR teams on new HR systems",
+  "Runs regional compensation audits",
+];
+
 export const SECTIONS = [
   { id: "top", label: "Intro" },
   { id: "path", label: "My path" },
