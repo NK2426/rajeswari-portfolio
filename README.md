@@ -6,12 +6,13 @@ Built with Next.js (App Router), TypeScript and Framer Motion, using the "Neural
 
 ## Motion
 
-- Interactive neural-network background whose links reach toward the cursor
-- Masked word-by-word heading reveals and a cycling typed line
-- Tilt cards with a pointer spotlight, magnetic buttons and a cursor glow
-- Count-up KPIs, growing budget and timeline bars, and a scroll-linked experience rail
-- Competency marquee that speeds up and skews with scroll velocity
-- Scroll progress bar, auto-hiding nav with active-section pill, and a streaming "Ask Raji" chat
+- Interactive neural-network background whose links reach toward the cursor (kept from the mockup)
+- "RG" monogram made of network nodes that assemble on load and scatter from the mouse
+- Headings that decode from random characters, and a cycling typed line
+- Cards with a scan line on reveal and a tracing border on hover
+- Odometer KPIs, a sticky "My path" story, a two-sided timeline that draws itself, and stacking case-study cards
+- Growing budget and fund bars, and a connected 30-60-90 plan
+- Section dots on the right, and a streaming "Ask Raji" chat
 
 Visitors who have *reduce motion* turned on in their OS get a static version.
 

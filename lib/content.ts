@@ -12,9 +12,34 @@ export const TYPED = [
   "> output: structure, clarity and on-budget delivery.",
 ];
 
-export const MARQUEE = [
-  "Budgeting", "Variance analysis", "Month-end close", "Fund utilisation", "Risk registers",
-  "Decision logs", "KPI tracking", "Management reporting", "Audit readiness", "Advanced Excel", "Stakeholder alignment",
+export const SECTIONS = [
+  { id: "top", label: "Intro" },
+  { id: "path", label: "My path" },
+  { id: "bring", label: "What I bring" },
+  { id: "experience", label: "Experience" },
+  { id: "cases", label: "Case studies" },
+  { id: "governance", label: "How I work" },
+  { id: "ask", label: "Ask Raji" },
+  { id: "skills", label: "Skills" },
+  { id: "contact", label: "Contact" },
+];
+
+export const CHAPTERS = [
+  {
+    n: "01", years: "2005 – 2012", title: "The ledger",
+    body: "Seven years as an accountant across a manufacturer, a non-profit and a cooperative. Budgets, reconciliations, internal audits and SOPs taught me that every number needs an owner and a trail.",
+    points: ["Budget proposals with programme managers", "Spending tracked against funding guidelines", "Internal audits and financial reports"],
+  },
+  {
+    n: "02", years: "2012 – today", title: "People and data",
+    body: "At CliniSys I moved from HR and admin into HRIS and compensation. I've worked with procurement, vendors, ISO and SEZ audits, an acquisition and the regional reward cycle, all of it running on data.",
+    points: ["HR and finance analytics in Cognos and UKG", "Regional reward cycle and compensation audits", "System improvements and team training"],
+  },
+  {
+    n: "03", years: "Next", title: "Sustainability",
+    body: "Sustainability programmes need what I've practised for 20 years: clear budgets, reliable data and steady governance. I want to make projects, funds and decisions visible for the team.",
+    points: ["Project governance and decision logs", "Fund utilisation and variance reporting", "Insight leaders can act on"],
+  },
 ];
 
 export const CONTACT = {
