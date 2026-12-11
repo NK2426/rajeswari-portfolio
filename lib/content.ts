@@ -14,7 +14,7 @@ export const TYPED = [
 
 // Skills network in the hero: three clusters joined to a central hub.
 export const SKILL_GRAPH = [
-  { name: "Finance", color: "#2dd4bf", skills: ["Budgeting", "Reconciliation", "Internal audit", "Variance analysis"] },
+  { name: "Finance", color: "#2dd4bf", skills: ["Budgeting", "Reconciliation", "Internal audit", "Spend monitoring"] },
   { name: "Governance", color: "#60a5fa", skills: ["KPI tracking", "Risk and compliance", "SOPs and records", "Stakeholders"] },
   { name: "Analytics", color: "#a78bfa", skills: ["Advanced Excel", "IBM Cognos", "UKG · HiBOB", "Leadership reports"] },
 ];
@@ -79,7 +79,7 @@ export const FUND = [
 ];
 
 export const BRING = [
-  { ic: "◷", title: "Project management", body: "I plan, coordinate and track initiatives, including KPIs, dependencies, risks and follow-up actions. I've run annual reward cycles, ISO audits and integration work during an acquisition from start to finish." },
+  { ic: "◷", title: "Project management", body: "I plan, coordinate and track work to fixed timelines with clear owners and follow-up actions. I lead the regional annual reward cycle, supervised ISO and SEZ audits, and coordinated across departments during an acquisition." },
   { ic: "₹", title: "Financial oversight", body: "Budgets, cost tracking, reconciliations and internal audit. I built budget proposals with programme managers and kept spending within funding guidelines." },
   { ic: "◈", title: "Data and insight", body: "I collect, validate and analyse data in IBM Cognos, UKG and Excel, then turn people and finance metrics into recommendations leaders can act on." },
   { ic: "▤", title: "Governance and records", body: "Documentation procedures, SOPs and compliance records that stand up to ISO and SEZ audits. Every decision has a trail." },
@@ -144,20 +144,20 @@ export const CASES = [
   {
     tag: "Financial oversight", title: "Keeping a non-profit programme within its funding", chart: true,
     problem: "Programme spending had to stay within strict funding guidelines, and donors expected clear reporting.",
-    approach: "I built budget proposals with programme managers, tracked spending against them every month, and ran internal audits to keep a clean trail.",
+    approach: "I built budget proposals with programme managers, monitored expenditure against funding guidelines, and ran internal audits to keep a clean trail.",
     result: "Stakeholder reports that showed the key indicators at a glance.", todo: "[Add: % of budget used / audit outcome]",
   },
   {
     tag: "Project management", title: "Running the regional annual reward cycle",
     problem: "The reward cycle had to be delivered across the region on a fixed timeline, with salary decisions benchmarked against the market and kept within budget.",
-    approach: "I planned the cycle end to end, covering benchmarks, budget modelling, approvals and benefit renewals, with clear milestones and stakeholder check-ins.",
+    approach: "I planned the cycle end to end, covering salary benchmarking, budget alignment and benefit renewals, working with HR Business Partners to the regional timeline.",
     result: "Delivered on schedule, with documented decisions.", todo: "[Add: number of employees covered / cycles run]",
   },
   {
     tag: "Data and governance", title: "Turning HR data into finance-ready insight",
-    problem: "People and cost data was spread across several systems, which made management reporting slow and inconsistent.",
-    approach: "I standardised reporting in IBM Cognos and UKG, wrote documentation guidelines, and trained HR staff and managers on the new process.",
-    result: "One consistent reporting view for leaders.", todo: "[Add: time saved per reporting cycle]",
+    problem: "Management needed reliable people and cost data from several HR systems to make reward and workforce decisions.",
+    approach: "I own HR and finance analytics reporting in IBM Cognos and UKG, wrote documentation guidelines, and trained HR staff and managers on new systems and processes.",
+    result: "Reporting that leaders use for reward and workforce decisions.", todo: "[Add: reports produced / audience / time saved]",
   },
 ];
 
@@ -181,21 +181,21 @@ export const PLAN = [
 // Preset interview answers. Review with Raji so they're in her own voice.
 export const QA: [string, string][] = [
   ["How do you keep a programme on budget?",
-   "I started my career as an accountant, so I treat a budget as a working plan rather than a one-off number. At Isha Outreach I built budget proposals with programme managers, **tracked spending every month against funding guidelines** and ran internal audits so every rupee had a clear trail. I'd bring the same rhythm to Sustainability: monthly accruals, short variance notes and one view of fund utilisation."],
+   "I started my career as an accountant, so I treat a budget as a working plan rather than a one-off number. At Isha Outreach I built budget proposals with programme managers, **monitored expenditure against funding guidelines** and ran internal audits so every rupee had a clear trail. In Sustainability I'd build on that with the month-end routine the role needs: accruals, short variance notes and one view of fund utilisation."],
   ["Why move into Sustainability?",
    "My work has always sat where **money, data and people** meet: seven years in accounting, then HR operations, analytics and compensation. Sustainability programmes need exactly that mix: clear budgets, reliable data and people who keep cross-functional work moving. I want that structure to serve work that matters beyond one company."],
   ["How do you present complex data to leaders?",
    "I start from the decision the leader has to make, not from the data. At CliniSys I turn people and finance metrics from **IBM Cognos and UKG** into short recommendations for HR Business Partners and regional leaders. Usually that's one page covering what changed, why it matters and what we need from you, with the detail in an appendix."],
   ["How do you run project governance?",
-   "I keep it simple and regular: a weekly status with KPIs and dependencies, a live **risk register and decision log**, and month-end cost reviews. I've run ISO and SEZ audits and a regional reward cycle this way, so records are always audit-ready and risks come up early, not late."],
+   "On the regional reward cycle and the ISO and SEZ audits I worked to fixed timelines with clear owners, documented decisions and audit-ready records. For Sustainability I'd formalise that into a weekly status with KPIs, a live **risk register and decision log**, and month-end cost reviews, so risks come up early, not late."],
   ["What tools do you use?",
-   "**Advanced Excel and PowerPoint** every day, plus IBM Cognos, UKG (UltiPro), HiBOB, Salesforce and Tally ERP 9. I haven't used SAP or Coupa hands-on yet. I pick up new systems quickly, and I've trained teams on every system rollout I've led."],
+   "**Advanced Excel and PowerPoint** every day, plus IBM Cognos, UKG (UltiPro), HiBOB, Salesforce and Tally ERP 9. I haven't used SAP or Coupa hands-on yet. I pick up new systems quickly, and at CliniSys I train HR staff and managers whenever we introduce a new system."],
   ["How do you work across countries and time zones?",
    "CliniSys is a global organisation, so I apply **global policies while adapting them to local needs** every day. I communicate early, write things down and make sure every action has a clear owner, which matters most when half the team is asleep."],
 ];
 
 export const SKILLS = [
-  { title: "Finance and analysis", tags: ["Budgeting", "Cost tracking", "Reconciliation", "Internal audit", "Variance analysis", "Salary benchmarking", "Financial reporting"] },
+  { title: "Finance and analysis", tags: ["Budgeting", "Cost tracking", "Reconciliation", "Internal audit", "Expenditure monitoring", "Salary benchmarking", "Financial reporting"] },
   { title: "Project and governance", tags: ["Planning and tracking", "KPIs", "Risk and compliance", "SOPs and documentation", "Stakeholder management", "Vendors and procurement"] },
   { title: "Tools", tags: ["Advanced Excel", "PowerPoint", "IBM Cognos", "UKG (UltiPro)", "HiBOB", "Salesforce", "Tally ERP 9"] },
 ];

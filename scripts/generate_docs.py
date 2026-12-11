@@ -8,6 +8,7 @@ public/Rajeswari_Govindhan_Cover_Letter.pdf. Keep the wording in step with
 lib/content.ts when either changes. Uses only built-in PDF fonts, so avoid
 characters outside Latin-1 (for example the rupee sign or arrows).
 """
+from datetime import date
 from pathlib import Path
 
 from reportlab.lib import colors
@@ -104,10 +105,10 @@ def resume():
 
     section(st, "Core competencies")
     comp = [
-        ("Project management and governance", "Planning and tracking, KPIs, dependencies, risk and compliance, "
-         "documentation and SOPs, audit readiness, stakeholder management"),
-        ("Financial oversight", "Budgeting, cost tracking, reconciliations, internal audit, variance analysis, "
-         "salary benchmarking, financial reporting"),
+        ("Project management and governance", "Planning and tracking to fixed timelines, cross-functional coordination, "
+         "compliance and audit readiness, documentation and SOPs, stakeholder management"),
+        ("Financial oversight", "Budget proposals, expenditure monitoring against budget, reconciliations, "
+         "internal audit, salary benchmarking, financial reporting"),
         ("Data and reporting", "Data collection and validation, HR and finance analytics, management reports, "
          "presenting insights to leaders and HR Business Partners"),
         ("Tools", "Advanced Excel, PowerPoint, IBM Cognos, UKG (UltiPro), HiBOB, Salesforce, ATS platforms, Tally ERP 9"),
@@ -206,7 +207,7 @@ def cover_letter():
     st = []
     header(st, "Finance &nbsp;|&nbsp; Project Governance &nbsp;|&nbsp; Analytics")
     st.append(Spacer(1, 6))
-    st.append(Paragraph("10 December 2026", S["letter"]))
+    st.append(Paragraph(date.today().strftime("%d %B %Y").lstrip("0"), S["letter"]))
     st.append(Paragraph("Hiring Team<br/>GBS Sustainability, Novo Nordisk<br/>Bengaluru, India", S["letter"]))
     st.append(Paragraph("<b>Re: Associate Lead - Sustainability (GBS, Bengaluru)</b>", S["letter"]))
     st.append(Paragraph("Dear Hiring Team,", S["letter"]))
