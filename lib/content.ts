@@ -21,7 +21,7 @@ export const SKILL_GRAPH = [
 
 // Rotating achievements, all taken from the resume and cover letter.
 export const ACHIEVEMENTS = [
-  "Coordinated ~7 funded community projects",
+  "Coordinated 10 funded community projects",
   "Managed 200+ customer accounts in steel trading",
   "Introduced Tally-based accounting and stock records",
   "Supported an acquisition and company-name change",
@@ -45,7 +45,7 @@ export const CHAPTERS = [
   {
     n: "01", years: "2005 – 2012", title: "The ledger",
     body: "Seven years as an accountant in a steel-trading business and two community-development NGOs. Daily accounts, fund flow, budgets and audit records taught me to see both the numbers and the operations behind them.",
-    points: ["200+ customer accounts, ledgers and collections", "~7 funded projects coordinated alongside accounting", "Budgets, fund utilisation and audit evidence"],
+    points: ["200+ customer accounts, ledgers and collections", "10 funded projects coordinated alongside accounting", "Budgets, fund utilisation and audit evidence"],
   },
   {
     n: "02", years: "2012 – today", title: "People and data",
@@ -82,7 +82,7 @@ export const FUND = [
 
 export const BRING = [
   { ic: "₹", title: "Financial ownership", body: "Daily accounts, cash and fund flow, customer and supplier ledgers, payments, payroll and audit records. At Sivanandha Corporation I introduced Tally-based accounting and stock records alongside manual controls." },
-  { ic: "◷", title: "Programme coordination", body: "At SWESTIC I coordinated about seven funded projects alongside accounting, following them from planning to implementation with the director, field teams, funders and government offices." },
+  { ic: "◷", title: "Programme coordination", body: "At SWESTIC I coordinated 10 funded projects alongside accounting, following them from planning to implementation with the director, field teams, funders and government offices." },
   { ic: "◈", title: "Fund utilisation", body: "Budgets, funding receipts, fund utilisation and expenditure evidence tracked so programme leaders can see where funds stand and what needs action next." },
   { ic: "▤", title: "Compliance and records", body: "Government departments, licences, renewals, statutory portals and SEZ records, plus documentation and follow-through during an acquisition and company-name change." },
   { ic: "↗", title: "People, systems and data", body: "Employee data in UKG, HiBob and related platforms; reporting, compensation analysis, regional compensation audits, salary benchmarking and annual reward cycles with US and global teams." },
@@ -111,7 +111,7 @@ export const JOBS = [
   {
     when: "Oct 2007 – Sep 2010", title: "Accountant and Project Coordination", org: "SWESTIC (community-development NGO)",
     points: [
-      "Combined accounting with coordination of **approximately seven projects** covering tuberculosis, HIV/AIDS-related community services, women's self-help groups and community development.",
+      "Combined accounting with coordination of **10 funded projects** covering tuberculosis, HIV/AIDS-related community services, women's self-help groups and community development.",
       "Tracked project budgets, funding receipts, **fund utilisation**, payroll, quotations, expenditure evidence and audit records with the director and field teams.",
       "Visited project locations and liaised with funders, government departments, hospitals and beneficiaries; supported staff training and stakeholder reporting.",
     ],
@@ -129,7 +129,7 @@ export const JOBS = [
 export const CASES = [
   {
     tag: "Fund utilisation", title: "Coordinating funds with community delivery", chart: true,
-    problem: "About seven funded projects (TB, HIV/AIDS-related services, women's self-help groups and community development) needed field delivery and accountability to funders and government.",
+    problem: "10 funded projects (TB, HIV/AIDS-related services, women's self-help groups and community development) needed field delivery and accountability to funders and government.",
     approach: "I combined accounting with programme coordination: tracking budgets, funding receipts, fund utilisation, payroll, quotations and audit evidence, and liaising with the director, field teams, hospitals, funders and government departments.",
     result: "Financial documentation and project follow-up stayed connected to what was happening on the ground, from planning to implementation.", todo: "",
   },
@@ -167,11 +167,11 @@ export const PLAN = [
 // Preset interview answers, drawn from the resume and cover letter. Review with Raji so they're in her own voice.
 export const QA: [string, string][] = [
   ["How do you keep a programme on budget?",
-   "I treat a budget as a working control, not a one-off number. At SWESTIC I ran the finance side of about seven funded projects: **budgets, funding receipts, fund utilisation**, payroll, quotations and audit evidence, while coordinating delivery with the director and field teams. At Isha Outreach I worked with programme managers on budget proposals and expenditure monitoring. The result each time: spending traceable to the plan, variances followed up early, and leaders knowing exactly where funds stand."],
+   "I treat a budget as a working control, not a one-off number. At SWESTIC I ran the finance side of 10 funded projects: **budgets, funding receipts, fund utilisation**, payroll, quotations and audit evidence, while coordinating delivery with the director and field teams. At Isha Outreach I worked with programme managers on budget proposals and expenditure monitoring. The result each time: spending traceable to the plan, variances followed up early, and leaders knowing exactly where funds stand."],
   ["Why a Sustainability Finance PMO role?",
    "Because it brings together the three things I have done for 20 years: **control the money, track the work and keep people aligned**. I have managed accounts and audits, coordinated funded projects from planning to implementation, and worked with US and global teams on data and reporting. A Finance PMO in Sustainability needs exactly that discipline, and it is work where getting the numbers right also supports environmental and social outcomes."],
   ["What makes you ready for a Finance PMO role?",
-   "Two decades of doing its core work. **The money:** daily accounts, ledgers, profit-and-loss records, banking, payroll and audit files for a business with 200+ customers. **The projects:** about seven funded projects tracked against budgets from planning to implementation. **The people:** funders, government departments, hospitals, and US and global colleagues at CliniSys. Systems and templates differ between organisations; the discipline of accurate records, early escalation and follow-through is what I bring to all of them."],
+   "Two decades of doing its core work. **The money:** daily accounts, ledgers, profit-and-loss records, banking, payroll and audit files for a business with 200+ customers. **The projects:** 10 funded projects tracked against budgets from planning to implementation. **The people:** funders, government departments, hospitals, and US and global colleagues at CliniSys. Systems and templates differ between organisations; the discipline of accurate records, early escalation and follow-through is what I bring to all of them."],
   ["How do you coordinate across many stakeholders?",
    "I have done it in very different settings: directors, field teams, hospitals, government departments, funders and beneficiaries at SWESTIC, and **US and global colleagues** at CliniSys. The method stays the same. I agree what is needed, write it down, give every action an owner and a date, and escalate early when something slips, so nobody is surprised at review time."],
   ["What tools do you use?",
