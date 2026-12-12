@@ -64,12 +64,14 @@ export const CONTACT = {
   linkedin: "https://www.linkedin.com/in/rajeswari-govindhan-0370a937/",
 };
 
+// Key numbers under the hero. viz picks the mini graphic (components/KpiViz.tsx);
+// proof says where the number comes from and shows on hover.
 export const KPIS = [
-  { label: "Years of experience", count: 20, suffix: "+", tag: "since 2005", w: "100%" },
-  { label: "Funded projects", count: 7, suffix: "", tag: "approx. · TB · HIV/AIDS · self-help groups", w: "60%" },
-  { label: "Customer accounts", count: 200, suffix: "+", tag: "ledgers · credit · collections", w: "85%" },
-  { label: "Teams worked with", text: "Global", tag: "India · US · global HRIS and audits", w: "90%" },
-];
+  { label: "Years of experience", count: 20, suffix: "+", tag: "From ledgers to global HRIS", viz: "timeline", proof: "Sivanandha · SWESTIC · Isha · CliniSys" },
+  { label: "Projects handled", count: 15, suffix: "+", tag: "Budgets tracked from plan to delivery", viz: "bars", proof: "Funded NGO and business projects" },
+  { label: "Customer accounts", count: 200, suffix: "+", tag: "Ledgers, credit and collections managed", viz: "ledger", proof: "Sivanandha Corporation · steel trading" },
+  { label: "Years at CliniSys", count: 14, suffix: "+", tag: "Through an acquisition, now with US and global teams", viz: "globe", proof: "Atlas Development → CliniSys India · since 2012" },
+] as const;
 
 export const FUND = [
   { label: "Budget", w: "100%", value: "100%", cls: "muted" },

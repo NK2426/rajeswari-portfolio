@@ -341,3 +341,39 @@ html[data-boot="done"] .boot-stage{transform:scale(1.12);filter:blur(4px)}
   .boot-bar,.boot-leaf .leaf{animation:none;transform:none}.boot-leaf .stem{animation:none;stroke-dashoffset:0}
   .boot-steps:after{animation:none;transform:scaleX(.66)}.boot-steps i{animation:none}
 }
+
+/* ============ KPI tiles: mini graphics + proof on hover (components/KpiViz.tsx) ============ */
+.kpi{transition:translate .35s var(--ease),box-shadow .35s var(--ease),border-color .35s}
+.kpi:hover{translate:0 -6px;border-color:rgba(45,212,191,.45);box-shadow:0 18px 40px -18px rgba(45,212,191,.45)}
+.kpi .k{padding-right:92px;min-height:2.6em}
+.kpi .d{min-height:2.6em}
+.kpi .proof{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);font:11px var(--mono);color:#5eead4;letter-spacing:.04em;opacity:.55;transition:opacity .3s}
+.kpi:hover .proof{opacity:1}
+.kv{position:absolute;top:16px;right:14px;width:88px;height:40px;pointer-events:none}
+.kv svg{width:100%;height:100%;overflow:visible}
+.kv-track,.kv-globe{fill:none;stroke:rgba(96,165,250,.2);stroke-width:1.5}
+.kv-draw,.kv-line,.kv-tick,.kv-arc{fill:none;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.2s var(--ease)}
+.kv-draw{stroke:#60a5fa;stroke-width:2}
+.kv-pop{fill:var(--accent);transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform .45s cubic-bezier(.34,1.56,.64,1)}
+.kv-now{fill:var(--accent3);filter:drop-shadow(0 0 4px var(--accent3))}
+.kv.on .kv-now{animation:kv-beat 1.8s 1.8s ease-in-out infinite}
+.kv-bar{fill:rgba(96,165,250,.55);transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0);transition:transform .8s var(--ease)}
+.kv-bar.hot{fill:var(--accent);filter:drop-shadow(0 0 5px rgba(45,212,191,.7))}
+.kv-target{stroke:rgba(167,139,250,.5);stroke-width:1;stroke-dasharray:3 3}
+.kv-line{stroke:rgba(230,241,255,.35);stroke-width:2}
+.kv-tick{stroke:var(--ok);stroke-width:2.2;transition-duration:.5s}
+.kv-arc{stroke:var(--accent2);stroke-width:1.6;transition-delay:.3s}
+.kv-pulse{fill:#fff;opacity:0;filter:drop-shadow(0 0 4px var(--accent))}
+.kv.on .kv-draw,.kv.on .kv-line,.kv.on .kv-tick,.kv.on .kv-arc{stroke-dashoffset:0}
+.kv.on .kv-pop{transform:scale(1)}
+.kv.on .kv-bar{transform:scaleY(1)}
+.kv.on .kv-pulse{opacity:1;transition:opacity .4s 1.4s}
+.kpi:hover .kv-bar{animation:kv-bounce .6s ease}
+@keyframes kv-beat{50%{transform:scale(1.35)}}
+@keyframes kv-bounce{40%{transform:scaleY(.8)}}
+@media (hover:none){.kpi .proof{opacity:1}}
+@media (prefers-reduced-motion:reduce){
+  .kv *{transition:none!important;animation:none!important}
+  .kv .kv-draw,.kv .kv-line,.kv .kv-tick,.kv .kv-arc{stroke-dashoffset:0}.kv .kv-pop{transform:none}.kv .kv-bar{transform:none}
+  .kpi:hover{translate:none}
+}

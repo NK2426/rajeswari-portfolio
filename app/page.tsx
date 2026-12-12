@@ -1,5 +1,6 @@
 import NeuralBackground from "@/components/NeuralBackground";
 import SkillNetwork from "@/components/SkillNetwork";
+import KpiViz from "@/components/KpiViz";
 import { Scramble, Reveal, ScanCard, Odometer, GrowBar, ColumnBar } from "@/components/Motion";
 import { Nav, SideDots, Typed, Story, Timeline, TimelineNode, CaseStack, AskRaji, Rich } from "@/components/Interactive";
 import {
@@ -54,10 +55,11 @@ export default function Page() {
         <section className="kpis wrap" aria-label="Key numbers">
           {KPIS.map((k, i) => (
             <ScanCard key={k.label} className="kpi" delay={i * 0.1}>
+              <KpiViz kind={k.viz} />
               <div className="k">{k.label}</div>
-              <div className="v">{"count" in k && k.count !== undefined ? <Odometer value={k.count} suffix={k.suffix} /> : k.text}</div>
+              <div className="v"><Odometer value={k.count} suffix={k.suffix} /></div>
               <div className="d">{k.tag}</div>
-              <div className="bar"><GrowBar width={k.w} delay={0.3 + i * 0.1} /></div>
+              <div className="proof">{k.proof}</div>
             </ScanCard>
           ))}
         </section>
