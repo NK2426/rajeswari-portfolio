@@ -27,12 +27,12 @@ export default function Page() {
         {/* HERO */}
         <section className="hero wrap" id="top">
           <div className="hero-text">
-            <Reveal variant="fade"><div className="chip"><span className="dot" />Open to Associate Lead · Sustainability · Bengaluru</div></Reveal>
+            <Reveal variant="fade"><div className="chip"><span className="dot" />Open to Associate Lead · Finance PMO · Sustainability</div></Reveal>
             <Scramble as="h1" onMount delay={0.2} speed={0.8} text="Rajeswari" grad="Govindhan" className="name" />
-            <Reveal delay={1.2}><p className="role">Finance <i>·</i> Project governance <i>·</i> Analytics</p></Reveal>
+            <Reveal delay={1.2}><p className="role">Finance <i>·</i> Programme coordination <i>·</i> People ops <i>·</i> HRIS</p></Reveal>
             <Reveal delay={1.4}><p className="tagline">Turning complex data into <span className="grad">clear decisions.</span></p></Reveal>
             <Typed />
-            <Reveal delay={1.6}><p className="lede">Twenty years across accounting, budgeting, HR analytics and compensation. I bring structure, clean data and clear reporting so leaders can decide with confidence.</p></Reveal>
+            <Reveal delay={1.6}><p className="lede">Twenty years across accounting, NGO programme coordination, people operations, compliance and HRIS. I turn scattered inputs into reliable information, keep funds and actions traceable, and help leaders focus on outcomes.</p></Reveal>
             <Reveal delay={1.8}>
               <div className="btns">
                 <a className="btn primary" href="#cases">View case studies →</a>
@@ -70,7 +70,7 @@ export default function Page() {
 
         {/* WHAT I BRING */}
         <section className="block wrap" id="bring">
-          <Head eyebrow="02 · What I bring" title="Built for the work of a" grad="Sustainability PMO" sub="Six things a Sustainability leadership team needs every month, and where I've done each one before." />
+          <Head eyebrow="02 · What I bring" title="Built for the work of a" grad="Finance PMO" sub="Six things a Sustainability finance team needs, and where I've done each one before." />
           <div className="cards">
             {BRING.map((b, i) => (
               <ScanCard key={b.title} className="card" delay={(i % 3) * 0.12}>
@@ -101,7 +101,7 @@ export default function Page() {
 
         {/* CASE STUDIES */}
         <section className="block wrap" id="cases">
-          <Head eyebrow="04 · Case studies" title="Problem → approach →" grad="result" sub="Three examples of the kind of work the Sustainability team needs." />
+          <Head eyebrow="04 · Case studies" title="Problem → approach →" grad="result" sub="Three examples from my resume of the kind of work a Finance PMO needs." />
           <CaseStack>
             {CASES.map((c, i) => (
               <article className="case panel" key={c.title}>
@@ -111,7 +111,7 @@ export default function Page() {
                   <dl>
                     <dt>Problem</dt><dd>{c.problem}</dd>
                     <dt>Approach</dt><dd>{c.approach}</dd>
-                    <dt>Result</dt><dd>{c.result} <em>{c.todo}</em></dd>
+                    <dt>Result</dt><dd>{c.result}{c.todo && <> <em>{c.todo}</em></>}</dd>
                   </dl>
                 </div>
                 <div className="case-side">
@@ -136,7 +136,7 @@ export default function Page() {
 
         {/* GOVERNANCE */}
         <section className="block wrap" id="governance">
-          <Head eyebrow="05 · How I work" title="A governance rhythm that" grad="keeps work moving" sub="The cadence I'd set up in the first 90 days, based on how I've run audits, reward cycles and budgets." />
+          <Head eyebrow="05 · How I work" title="A governance rhythm that" grad="keeps work moving" sub="The cadence I'd set up in the first 90 days, based on how I've handled budgets, funded programmes and audits." />
           <div className="gov">
             <ScanCard>
               <h4>Decision log · cadence</h4>
@@ -191,7 +191,7 @@ export default function Page() {
           <ScanCard>
             <span className="eyebrow">08 · Contact</span>
             <h2>Let&apos;s make sustainability work <span className="grad">visible.</span></h2>
-            <p>I&apos;m open to Associate Lead roles in Sustainability, PMO and FP&amp;A in Bengaluru.</p>
+            <p>I&apos;m open to Associate Lead roles in Finance PMO and Sustainability.</p>
             <div className="btns">
               <a className="btn primary" href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
               <a className="btn ghost" href={CONTACT.linkedin} target="_blank" rel="noopener">LinkedIn ↗</a>
@@ -210,7 +210,7 @@ export default function Page() {
         </section>
       </main>
 
-      <footer>© {new Date().getFullYear()} Rajeswari Govindhan · Bengaluru, India</footer>
+      <footer>© {new Date().getFullYear()} Rajeswari Govindhan · Chennai, India</footer>
     </>
   );
 }

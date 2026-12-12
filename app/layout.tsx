@@ -9,7 +9,7 @@ const serif = Fraunces({ subsets: ["latin"], variable: "--f-serif", display: "sw
 export const metadata: Metadata = {
   title: "Rajeswari Govindhan · Finance, PMO and Analytics",
   description:
-    "Rajeswari Govindhan: 20 years across finance, project governance, analytics and people operations. Turning complex data into clear decisions for sustainability programmes.",
+    "Rajeswari Govindhan: 20+ years across accounting, NGO programme coordination, people operations and HRIS & analytics. Making funds, actions and information traceable for sustainability programmes.",
 };
 
 // Applies the saved theme before first paint so there is no flash of the default theme.

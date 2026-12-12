@@ -8,7 +8,6 @@ public/Rajeswari_Govindhan_Cover_Letter.pdf. Keep the wording in step with
 lib/content.ts when either changes. Uses only built-in PDF fonts, so avoid
 characters outside Latin-1 (for example the rupee sign or arrows).
 """
-from datetime import date
 from pathlib import Path
 
 from reportlab.lib import colors
@@ -53,7 +52,7 @@ def header(story, subtitle):
     story.append(Paragraph(subtitle, S["tag"]))
     story.append(Spacer(1, 3))
     story.append(Paragraph(
-        f'Open to roles in Bengaluru, India &nbsp;|&nbsp; <a href="mailto:{EMAIL}" color="#0f8f80">{EMAIL}</a>'
+        f'Chennai, India &nbsp;|&nbsp; <a href="mailto:{EMAIL}" color="#0f8f80">{EMAIL}</a>'
         f' &nbsp;|&nbsp; <a href="https://www.{LINKEDIN}" color="#0f8f80">{LINKEDIN}</a>'
         f' &nbsp;|&nbsp; <a href="https://{SITE}" color="#0f8f80">{SITE}</a>', S["contact"]))
     story.append(Spacer(1, 6))
@@ -90,28 +89,30 @@ def resume():
     doc = SimpleDocTemplate(str(OUT / "Rajeswari_Govindhan_Resume.pdf"), pagesize=A4,
                             leftMargin=16 * mm, rightMargin=16 * mm, topMargin=14 * mm, bottomMargin=16 * mm,
                             title=f"{NAME} - Resume", author=NAME,
-                            subject="Finance, project governance and analytics")
+                            subject="Accounting, people operations, project coordination, HRIS and analytics")
     st = []
-    header(st, "Finance &nbsp;|&nbsp; Project Governance &nbsp;|&nbsp; Analytics &nbsp;&nbsp;-&nbsp;&nbsp; 20+ years")
+    header(st, "Accounting &nbsp;|&nbsp; People Operations &nbsp;|&nbsp; Project Coordination &nbsp;|&nbsp; HRIS &amp; Analytics")
 
-    section(st, "Profile")
+    section(st, "Professional profile")
     st.append(Paragraph(
-        "Finance and operations professional with over 20 years across accounting, budgeting, HR analytics and "
-        "compensation. Seven years as an accountant managing budgets, reconciliations and internal audits, followed "
-        "by more than fourteen years at CliniSys India leading HRIS reporting, the regional reward cycle, compliance "
-        "audits and system improvements. Brings structure, reliable data and clear reporting that help leaders decide, "
-        "and the cross-functional experience to keep programmes on track and within budget. Now seeking to apply these "
-        "strengths to project management and financial oversight in Sustainability.", S["body"]))
+        "Versatile business operations professional with 20+ years of experience across accounting and finance "
+        "administration, NGO programme coordination, HR and people operations, office and facilities management, "
+        "compliance, procurement and HR systems. Experienced in managing day-to-day financial records, budgets, cash and "
+        "fund flow, audit support, employee services, compensation reporting and stakeholder relationships. Progressed "
+        "from hands-on accounting roles to cross-functional operational and HRIS responsibilities, collaborating with "
+        "India, US and global teams. Known for structured documentation, practical problem-solving, dependable "
+        "follow-through and adapting to changing organisational needs.", S["body"]))
 
-    section(st, "Core competencies")
+    section(st, "Areas of expertise")
     comp = [
-        ("Project management and governance", "Planning and tracking to fixed timelines, cross-functional coordination, "
-         "compliance and audit readiness, documentation and SOPs, stakeholder management"),
-        ("Financial oversight", "Budget proposals, expenditure monitoring against budget, reconciliations, "
-         "internal audit, salary benchmarking, financial reporting"),
-        ("Data and reporting", "Data collection and validation, HR and finance analytics, management reports, "
-         "presenting insights to leaders and HR Business Partners"),
-        ("Tools", "Advanced Excel, PowerPoint, IBM Cognos, UKG (UltiPro), HiBOB, Salesforce, ATS platforms, Tally ERP 9"),
+        ("Finance", "Accounting and financial controls; cash/fund flow, budgets and expenditure; payroll, wages and "
+         "benefits; audits and record management"),
+        ("Programmes and operations", "NGO project coordination; procurement, vendors and facilities; government "
+         "portals, licences and compliance; process improvement and training"),
+        ("People and data", "HR operations and employee lifecycle; recruitment and employee relations; HRIS, "
+         "compensation analytics and reporting"),
+        ("Systems", "Tally ERP 9, UKG, HiBob, IBM Cognos, Salesforce, applicant tracking systems (ATS), HR/payroll and "
+         "government compliance portals"),
     ]
     rows = [[Paragraph(a, S["cell_h"]), Paragraph(b, S["cell"])] for a, b in comp]
     t = Table(rows, colWidths=["30%", "70%"])
@@ -122,80 +123,120 @@ def resume():
     st.append(t)
 
     section(st, "Professional experience")
-    st.append(job("HRIS and Compensation Manager", "CliniSys India Private Limited, Kolkata", "Jun 2021 - Present", [
-        "Own HR analytics and reporting with a focus on people metrics and <b>finance analytics</b>, giving management "
-        "reliable data for decisions.",
-        "Lead the <b>regional annual reward cycle</b>: salary benchmarking, budget alignment and benefit renewals, "
-        "delivered to a fixed timeline across the region.",
-        "Run <b>regional compensation audits</b> and advise HR Business Partners on compensation policy and market trends.",
-        "Analyse, recommend and implement system enhancements; train HR staff and managers on new systems and processes.",
-        "Develop documentation procedures and guidelines that standardise HR operations; manage onboarding, retention, "
-        "leave and separation in line with global policy adapted to local needs.",
+    st.append(job("HR, Administration, HRIS and Compensation",
+                  "CliniSys India Private Limited (formerly Atlas Development Corporation)", "May 2012 - Present", [
+        "Progressive responsibilities in HR and administration, facilities, people operations, HRIS and compensation; "
+        "most recently working in operations support and with US/global teams.",
+        "<b>People operations:</b> supported end-to-end employee lifecycle activities including recruitment "
+        "coordination, onboarding, employee records, leave, benefits, insurance, employee queries, performance review "
+        "processes and separations.",
+        "<b>HRIS and analytics:</b> maintained and reviewed employee data across UKG, HiBob and related platforms; "
+        "supported reporting, compensation analysis, regional compensation audits, salary benchmarking and annual "
+        "reward/benefit cycles.",
+        "<b>Administration and facilities:</b> coordinated office operations, procurement, suppliers, housekeeping, "
+        "workplace services and administrative budgets.",
+        "<b>Compliance and corporate changes:</b> managed documentation and follow-up with government departments, "
+        "licences, renewals, statutory portals and SEZ-related records; supported acquisition and company-name "
+        "transitions.",
+        "<b>Process and stakeholder coordination:</b> documented procedures, trained users, implemented system/process "
+        "improvements and partnered with US and global colleagues to maintain data quality and complete actions on time.",
     ]))
-    st.append(job("Senior HR and Admin Executive", "CliniSys India Private Limited", "May 2019 - Jun 2021", [
-        "Coordinated across departments during the <b>company acquisition</b>, keeping complex benefits programmes and "
-        "records consistent.",
-        "Supervised <b>ISO and SEZ audits</b> and maintained compliant documentation.",
-        "Designed HR policies, training programmes and performance review processes linking individual goals to "
-        "business objectives.",
+    st.append(job("Accountant", "Isha Outreach / Isha Foundation", "Sep 2010 - May 2012", [
+        "Handled daily accounting entries, cash and fund-flow records, supporting vouchers and financial documentation "
+        "for funded and government-linked programmes.",
+        "Worked with programme managers on budget proposals, expenditure monitoring, financial reporting and audit "
+        "preparation; supported project staff administration and compliance.",
     ]))
-    st.append(job("HR and Admin Executive", "CliniSys India Private Limited", "May 2012 - Apr 2019", [
-        "Managed <b>procurement, vendor relations and logistics</b> within budget constraints.",
-        "Maintained comprehensive office documentation; led onboarding, engagement and recognition programmes.",
+    st.append(job("Accountant and Project Coordination", "SASTIK / SWESTIC (community-development NGO)",
+                  "Oct 2007 - Sep 2010", [
+        "Combined accounting with coordination of approximately seven programmes covering tuberculosis, "
+        "HIV/AIDS-related community services, women's self-help groups and community development.",
+        "Tracked project budgets, funding receipts, fund utilisation, payroll, quotations, expenditure evidence and "
+        "audit records; coordinated programme requirements with the director and field teams.",
+        "Visited project locations and liaised with funders, government departments, hospitals and beneficiaries; "
+        "supported staff training, implementation follow-up and stakeholder reporting.",
     ]))
-    st.append(job("Accountant", "Isha Outreach (non-profit), Coimbatore", "Sep 2010 - May 2012", [
-        "Developed <b>budget proposals with programme managers</b> and monitored expenditure against funding guidelines.",
-        "Managed <b>internal audit</b> processes to ensure financial compliance.",
-        "Prepared stakeholder financial reports highlighting key indicators for strategic decisions.",
-    ]))
-    st.append(job("Accountant", "SWESTIC, Dindigul", "Oct 2007 - Sep 2010", [
-        "Performed financial reconciliations and ensured compliance with fiscal policies; oversaw office systems and "
-        "staff recruitment.",
-    ]))
-    st.append(job("Accountant", "Sivanandha Corporation, Dindigul", "Jun 2005 - Sep 2007", [
-        "Managed financial records, budgets and analysis; wrote standard operating procedures that improved reporting "
-        "accuracy; trained junior accounting staff, reducing errors.",
+    st.append(job("Accountant", "Sivanandha Corporation", "Jun 2005 - Sep 2007", [
+        "Managed daybooks, cash flow, customer and supplier ledgers, collections, credit and repayment follow-up, "
+        "payments, profit-and-loss records and banking for a steel-trading business serving 200+ customers.",
+        "Administered salary and weekly wage records for employees and labourers; maintained inventory, vouchers, bills, "
+        "audit documentation and sales/service tax-related records.",
+        "Introduced Tally-based accounting and stock records alongside manual controls; coordinated custom steel-cutting "
+        "orders from customer specifications through production and dispatch verification.",
     ]))
 
-    section(st, "Education and certifications")
+    section(st, "Education and professional learning")
     st.append(bullets([
-        "<b>MBA, Human Resource Management</b> - Annamalai University, Chidambaram",
-        "<b>B.Sc. Mathematics</b> - Madurai Kamaraj University, Madurai",
-        "<b>Know Your Numbers</b> (accounting, finance and taxation) - Accopedia, Coimbatore",
-        "<b>Business English Certificate, Vantage</b> (Cambridge BEC)",
-        "Diploma in Cooperative Management (DCM); Diploma in Office Automation (DOA); Tally ERP 9",
+        "<b>MBA, Human Resource Management</b> - Annamalai University",
+        "<b>B.Sc., Mathematics</b> - Madurai Kamaraj University",
+        "Know Your Numbers (Accounting, Finance and Taxation); Diploma in Cooperative Management; Diploma in Office "
+        "Automation; Business English Certificate Vantage",
     ]))
     doc.build(st, onFirstPage=footer, onLaterPages=footer)
 
 
+# Word for word from Rajeswari_Govindhan_Employer_Connection_Cover_Letter.docx (dated 12 December 2026).
+# Lines starting with "## " are sub-headings. Dashes and quotes are plain ASCII for the built-in PDF fonts.
+LETTER_DATE = "12 December 2026"
 LETTER = [
-    "When I read that this role exists to make sure projects, funds and decisions are visible, well organised and "
-    "moving, I recognised the work I have done for twenty years. I am applying for the <b>Associate Lead - "
-    "Sustainability</b> position in Bengaluru because it brings together what I do best: managing money carefully, "
-    "turning data into decisions, and keeping cross-functional work on track.",
+    "The strongest lesson from my career is that good operations depend on more than completing individual tasks. "
+    "They depend on knowing where funds are going, what teams need, which commitments are outstanding and whether "
+    "leaders can trust the information in front of them. That is why the Associate Lead - Finance PMO opportunity in "
+    "Novo Nordisk's Sustainability team interests me. It brings together the financial discipline, project "
+    "coordination, people management and operational follow-through that have shaped my career.",
 
-    "My career began in accounting. Over seven years at Sivanandha Corporation, SWESTIC and Isha Outreach, I managed "
-    "financial records, budgets and reconciliations, ran internal audits and wrote standard operating procedures. At "
-    "Isha Outreach, a non-profit, I built budget proposals with programme managers and tracked spending against funding "
-    "guidelines - the same partnership with Programme Managers and finance that this role describes.",
+    "I bring more than 20 years of experience across accounting, community programmes and business operations. My "
+    "background is not limited to one function. I have managed financial records and payments, coordinated funded "
+    "projects, supported procurement and audit processes, administered employee services and worked with global "
+    "colleagues on HR systems and analytics. This breadth helps me understand how financial decisions affect people, "
+    "suppliers, projects and delivery.",
 
-    "For more than fourteen years at CliniSys India, I have grown from HR and administration into HRIS and compensation "
-    "management. I lead the regional annual reward cycle, from salary benchmarking to benefit renewals; run regional "
-    "compensation audits; supervised ISO and SEZ audits; and coordinated across departments during the company's "
-    "acquisition. Today I own HR analytics and reporting with a focus on people and finance metrics, using IBM Cognos, "
-    "UKG and advanced Excel to give management clear, reliable insight. I also write documentation procedures and train "
-    "managers on new systems, so improvements last after they are rolled out.",
+    "## What I would bring to your team",
 
-    "In the Sustainability team I would set up a simple, steady governance rhythm: weekly status and KPIs, a live risk "
-    "register and decision log, month-end cost tracking and variance reporting, and concise decision papers that show "
-    "leaders what they need to act on. I have not yet worked hands-on with SAP or Coupa, but I have learned every system "
-    "my roles have required and trained others to use them, and I am keen to build that experience quickly.",
+    "<b>Financial ownership and practical controls.</b> At Sivanandha Corporation, a steel-trading business, I managed "
+    "daily accounts, cash and fund flow, customer and supplier ledgers, credit and collection follow-up, wages, "
+    "inventory and audit records. I supported more than 200 customer accounts and introduced Tally-based accounting and "
+    "stock records. The work required careful coordination between customer requirements, available stock, production "
+    "activities, payments and documentation. It taught me to see both the numbers and the operations behind them.",
 
-    "I would welcome the chance to discuss how I can help turn Sustainability priorities into delivery that stays on "
-    f'track and within budget. My portfolio, with case studies and a 30-60-90 day plan, is at '
-    f'<a href="https://{SITE}" color="#0f8f80">{SITE}</a>.',
+    "<b>Project coordination and responsible fund utilisation.</b> At SASTIK/SWESTIC, I combined my accountant "
+    "responsibilities with coordination of approximately seven community and public-health programmes. I worked with "
+    "programme leadership, field teams, government offices, hospitals and funding stakeholders to follow projects from "
+    "planning to implementation. I monitored budgets, tracked funds and payroll, collected quotations, followed up on "
+    "purchasing and payments, maintained audit evidence and supported staff training and field reporting. At Isha "
+    "Outreach, I continued to support funded programmes through accounting, expenditure monitoring, financial reports "
+    "and audit documentation. These experiences closely connect with your need for visibility into project progress, "
+    "fund utilisation, risks and follow-up actions.",
 
-    "Thank you for your time and consideration.",
+    "<b>People, systems and change.</b> Since 2012, my work at Atlas Development Corporation and its successor, CliniSys "
+    "India Private Limited, has expanded into HR administration, employee lifecycle management, benefits, procurement, "
+    "facilities, government compliance and global HRIS and compensation analytics. I supported documentation and "
+    "regulatory follow-through during acquisition and company-name changes. More recently, I have worked with US and "
+    "global colleagues, maintaining data in systems including UKG and HiBob, supporting compensation reporting and "
+    "audits, improving processes and helping teams complete work across organisational boundaries.",
+
+    "<b>Procurement with purpose.</b> Across these roles, I have worked with operational requirements, supplier "
+    "quotations, purchasing documentation, approvals, payment follow-up and record maintenance. My focus has been on "
+    "matching what is purchased to the actual business or programme requirement, ensuring that the relevant evidence is "
+    "available and that stakeholders know what action is needed next.",
+
+    "## Why this role, and why now",
+
+    "I understand that the Sustainability Finance PMO role requires structured project plans, KPI and risk tracking, "
+    "management reporting, budgeting and close collaboration with finance and programme managers. My direct experience "
+    "in accounting, budget monitoring, audits, programme coordination and reporting gives me a practical foundation. I "
+    "would bring an organised approach to documentation, early escalation, clear communication and consistent "
+    "follow-through. I also recognise that formal PMO practices and certain finance activities, such as accruals and "
+    "month-end close, may require further role-specific learning; I would approach those responsibilities with honesty "
+    "and commitment.",
+
+    "What motivates me is the opportunity to make complex work easier for others to manage: turning scattered inputs "
+    "into reliable information, ensuring funds and actions are traceable, and helping programme leaders focus on "
+    "outcomes. I would welcome the opportunity to bring that mindset to Novo Nordisk's Sustainability organisation and "
+    "to grow with the team.",
+
+    "Thank you for considering my application. I would value a conversation about how my experience across finance, "
+    "programme delivery, people operations and systems could contribute to your team.",
 ]
 
 
@@ -203,19 +244,22 @@ def cover_letter():
     doc = SimpleDocTemplate(str(OUT / "Rajeswari_Govindhan_Cover_Letter.pdf"), pagesize=A4,
                             leftMargin=20 * mm, rightMargin=20 * mm, topMargin=16 * mm, bottomMargin=16 * mm,
                             title=f"{NAME} - Cover letter", author=NAME,
-                            subject="Associate Lead - Sustainability, GBS Bengaluru")
+                            subject="Associate Lead - Finance PMO (Level 7), Requisition 349764")
     st = []
-    header(st, "Finance &nbsp;|&nbsp; Project Governance &nbsp;|&nbsp; Analytics")
+    header(st, "Accounting &nbsp;|&nbsp; People Operations &nbsp;|&nbsp; Project Coordination &nbsp;|&nbsp; HRIS &amp; Analytics")
     st.append(Spacer(1, 6))
-    st.append(Paragraph(date.today().strftime("%d %B %Y").lstrip("0"), S["letter"]))
-    st.append(Paragraph("Hiring Team<br/>GBS Sustainability, Novo Nordisk<br/>Bengaluru, India", S["letter"]))
-    st.append(Paragraph("<b>Re: Associate Lead - Sustainability (GBS, Bengaluru)</b>", S["letter"]))
-    st.append(Paragraph("Dear Hiring Team,", S["letter"]))
+    st.append(Paragraph(LETTER_DATE, S["letter"]))
+    st.append(Paragraph("Hiring Manager<br/>GBS Sustainability<br/>Novo Nordisk, Bengaluru", S["letter"]))
+    st.append(Paragraph("<b>Subject: Associate Lead - Finance PMO (Level 7) | Requisition 349764</b>", S["letter"]))
+    st.append(Paragraph("Dear Hiring Manager,", S["letter"]))
     for p in LETTER:
-        st.append(Paragraph(p, S["letter"]))
+        if p.startswith("## "):
+            st.append(Paragraph(p[3:], S["h"]))
+        else:
+            st.append(Paragraph(p, S["letter"]))
     st.append(Spacer(1, 4))
-    st.append(Paragraph(f"Yours sincerely,<br/><br/><b>{NAME}</b>", S["letter"]))
-    doc.build(st)
+    st.append(Paragraph(f"Sincerely,<br/><br/><b>{NAME}</b>", S["letter"]))
+    doc.build(st, onFirstPage=footer, onLaterPages=footer)
 
 
 if __name__ == "__main__":
