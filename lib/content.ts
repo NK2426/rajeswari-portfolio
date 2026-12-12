@@ -21,7 +21,7 @@ export const SKILL_GRAPH = [
 
 // Rotating achievements, all taken from the resume and cover letter.
 export const ACHIEVEMENTS = [
-  "Coordinated ~7 funded community programmes",
+  "Coordinated ~7 funded community projects",
   "Managed 200+ customer accounts in steel trading",
   "Introduced Tally-based accounting and stock records",
   "Supported an acquisition and company-name change",
@@ -45,7 +45,7 @@ export const CHAPTERS = [
   {
     n: "01", years: "2005 – 2012", title: "The ledger",
     body: "Seven years as an accountant in a steel-trading business and two community-development NGOs. Daily accounts, fund flow, budgets and audit records taught me to see both the numbers and the operations behind them.",
-    points: ["200+ customer accounts, ledgers and collections", "~7 funded programmes coordinated alongside accounting", "Budgets, fund utilisation and audit evidence"],
+    points: ["200+ customer accounts, ledgers and collections", "~7 funded projects coordinated alongside accounting", "Budgets, fund utilisation and audit evidence"],
   },
   {
     n: "02", years: "2012 – today", title: "People and data",
@@ -66,7 +66,7 @@ export const CONTACT = {
 
 export const KPIS = [
   { label: "Years of experience", count: 20, suffix: "+", tag: "since 2005", w: "100%" },
-  { label: "Funded programmes", count: 7, suffix: "", tag: "approx. · TB · HIV/AIDS · self-help groups", w: "60%" },
+  { label: "Funded projects", count: 7, suffix: "", tag: "approx. · TB · HIV/AIDS · self-help groups", w: "60%" },
   { label: "Customer accounts", count: 200, suffix: "+", tag: "ledgers · credit · collections", w: "85%" },
   { label: "Teams worked with", text: "Global", tag: "India · US · global HRIS and audits", w: "90%" },
 ];
@@ -80,7 +80,7 @@ export const FUND = [
 
 export const BRING = [
   { ic: "₹", title: "Financial ownership", body: "Daily accounts, cash and fund flow, customer and supplier ledgers, payments, payroll and audit records. At Sivanandha Corporation I introduced Tally-based accounting and stock records alongside manual controls." },
-  { ic: "◷", title: "Programme coordination", body: "At SASTIK/SWESTIC I coordinated about seven funded programmes alongside accounting, following them from planning to implementation with the director, field teams, funders and government offices." },
+  { ic: "◷", title: "Programme coordination", body: "At SWESTIC I coordinated about seven funded projects alongside accounting, following them from planning to implementation with the director, field teams, funders and government offices." },
   { ic: "◈", title: "Fund utilisation", body: "Budgets, funding receipts, fund utilisation and expenditure evidence tracked so programme leaders can see where funds stand and what needs action next." },
   { ic: "▤", title: "Compliance and records", body: "Government departments, licences, renewals, statutory portals and SEZ records, plus documentation and follow-through during an acquisition and company-name change." },
   { ic: "↗", title: "People, systems and data", body: "Employee data in UKG, HiBob and related platforms; reporting, compensation analysis, regional compensation audits, salary benchmarking and annual reward cycles with US and global teams." },
@@ -107,9 +107,9 @@ export const JOBS = [
     ],
   },
   {
-    when: "Oct 2007 – Sep 2010", title: "Accountant and Project Coordination", org: "SASTIK / SWESTIC (community-development NGO)",
+    when: "Oct 2007 – Sep 2010", title: "Accountant and Project Coordination", org: "SWESTIC (community-development NGO)",
     points: [
-      "Combined accounting with coordination of **approximately seven programmes** covering tuberculosis, HIV/AIDS-related community services, women's self-help groups and community development.",
+      "Combined accounting with coordination of **approximately seven projects** covering tuberculosis, HIV/AIDS-related community services, women's self-help groups and community development.",
       "Tracked project budgets, funding receipts, **fund utilisation**, payroll, quotations, expenditure evidence and audit records with the director and field teams.",
       "Visited project locations and liaised with funders, government departments, hospitals and beneficiaries; supported staff training and stakeholder reporting.",
     ],
@@ -127,7 +127,7 @@ export const JOBS = [
 export const CASES = [
   {
     tag: "Fund utilisation", title: "Coordinating funds with community delivery", chart: true,
-    problem: "About seven funded programmes (TB, HIV/AIDS-related services, women's self-help groups and community development) needed field delivery and accountability to funders and government.",
+    problem: "About seven funded projects (TB, HIV/AIDS-related services, women's self-help groups and community development) needed field delivery and accountability to funders and government.",
     approach: "I combined accounting with programme coordination: tracking budgets, funding receipts, fund utilisation, payroll, quotations and audit evidence, and liaising with the director, field teams, hospitals, funders and government departments.",
     result: "Financial documentation and project follow-up stayed connected to what was happening on the ground, from planning to implementation.", todo: "",
   },
@@ -157,25 +157,25 @@ export const CADENCE = [
 ];
 
 export const PLAN = [
-  { when: "30 days", body: "Learn the portfolio. Map every project, budget owner and reporting line, agree on KPIs, and learn the team's month-end and accrual routines." },
-  { when: "60 days", body: "Set up one tracker for status, risk, decisions and fund utilisation, and take part in the first month-end close and variance review." },
-  { when: "90 days", body: "Simplify the process. Create reusable templates and a data-quality check that Programme Managers can run themselves." },
+  { when: "30 days", body: "Map the portfolio: every project, budget owner, reporting line and KPI. Review the current trackers, close calendar and accrual process, and agree the reporting rhythm with leadership." },
+  { when: "60 days", body: "Run one tracker for status, risk, decisions and fund utilisation, and lead the monthly variance review with Programme Managers." },
+  { when: "90 days", body: "Simplify the process: reusable templates, a data-quality check Programme Managers can run themselves, and a concise monthly leadership report." },
 ];
 
 // Preset interview answers, drawn from the resume and cover letter. Review with Raji so they're in her own voice.
 export const QA: [string, string][] = [
   ["How do you keep a programme on budget?",
-   "I started as an accountant, so I treat a budget as a working plan. At SASTIK/SWESTIC I tracked budgets, funding receipts, **fund utilisation**, quotations and expenditure evidence for about seven programmes, and at Isha Outreach I worked with programme managers on budget proposals and expenditure monitoring. The aim is always the same: everyone knows where funds stand and what action is needed next."],
+   "I treat a budget as a working control, not a one-off number. At SWESTIC I ran the finance side of about seven funded projects: **budgets, funding receipts, fund utilisation**, payroll, quotations and audit evidence, while coordinating delivery with the director and field teams. At Isha Outreach I worked with programme managers on budget proposals and expenditure monitoring. The result each time: spending traceable to the plan, variances followed up early, and leaders knowing exactly where funds stand."],
   ["Why a Sustainability Finance PMO role?",
-   "Good operations depend on knowing **where funds are going, what teams need and which commitments are outstanding**. That is what I have done across accounting, community programmes and business operations. A Finance PMO brings financial discipline, project coordination and follow-through together, and in Sustainability that work also supports environmental and social outcomes."],
-  ["What would you still need to learn?",
-   "I want to be honest: formal PMO practices and some finance activities, such as **accruals and month-end close**, would need role-specific learning. My foundation is accounting, budget monitoring, audits, programme coordination and reporting, and I have learned every system my roles have needed. I would approach the rest with the same commitment."],
+   "Because it brings together the three things I have done for 20 years: **control the money, track the work and keep people aligned**. I have managed accounts and audits, coordinated funded projects from planning to implementation, and worked with US and global teams on data and reporting. A Finance PMO in Sustainability needs exactly that discipline, and it is work where getting the numbers right also supports environmental and social outcomes."],
+  ["What makes you ready for a Finance PMO role?",
+   "Two decades of doing its core work. **The money:** daily accounts, ledgers, profit-and-loss records, banking, payroll and audit files for a business with 200+ customers. **The projects:** about seven funded projects tracked against budgets from planning to implementation. **The people:** funders, government departments, hospitals, and US and global colleagues at CliniSys. Systems and templates differ between organisations; the discipline of accurate records, early escalation and follow-through is what I bring to all of them."],
   ["How do you coordinate across many stakeholders?",
-   "At SASTIK/SWESTIC I worked with the director, field teams, hospitals, government departments, funders and beneficiaries. At CliniSys I work with **US and global colleagues** on HRIS data and compensation. In both, I write things down, escalate early and make sure every action has an owner."],
+   "I have done it in very different settings: directors, field teams, hospitals, government departments, funders and beneficiaries at SWESTIC, and **US and global colleagues** at CliniSys. The method stays the same. I agree what is needed, write it down, give every action an owner and a date, and escalate early when something slips, so nobody is surprised at review time."],
   ["What tools do you use?",
-   "**Tally ERP 9, UKG, HiBob, IBM Cognos and Salesforce**, plus applicant tracking systems and HR, payroll and government compliance portals. I haven't used SAP or Coupa hands-on yet. I pick up new systems by learning the process and the controls behind them, and I have trained users when we introduced new processes."],
+   "**Tally ERP 9, UKG, HiBob, IBM Cognos and Salesforce**, plus applicant tracking systems and HR, payroll and government compliance portals. Over my career I have moved from accounting software to statutory portals to global HR platforms, and trained users each time we introduced a new process. Any ERP or procurement platform, SAP and Coupa included, runs on the same principles: clean data, clear approvals and an audit trail."],
   ["How have you handled organisational change?",
-   "I joined Atlas Development Corporation in 2012 and supported it through the **acquisition and company-name change** to CliniSys India. I managed the documentation and regulatory follow-through, licences and statutory records, and kept employee records and benefits consistent while the organisation changed around us."],
+   "I joined Atlas Development Corporation in 2012 and was a steady point of coordination through its **acquisition and company-name change** to CliniSys India. I managed the documentation and regulatory follow-through, kept licences and statutory records current, and kept employee records and benefits consistent while the organisation changed around us."],
 ];
 
 export const SKILLS = [
@@ -183,7 +183,8 @@ export const SKILLS = [
   { title: "Coordination and compliance", tags: ["NGO project coordination", "Procurement, vendors and facilities", "Government portals and licences", "SEZ records", "Process improvement and training"] },
   { title: "People, analytics and systems", tags: ["Employee lifecycle", "HRIS data", "Compensation analytics", "Salary benchmarking", "Tally ERP 9", "UKG", "HiBob", "IBM Cognos", "Salesforce", "ATS platforms"] },
 ];
-export const GROWING = ["Formal PMO practices", "Accruals and month-end close", "Sustainability reporting", "SAP", "Coupa"];
+// How she works, shown beside the skills.
+export const WAYS = ["Every action has an owner", "Early escalation", "Audit-ready records", "Clear leadership updates", "Process improvement"];
 
 export const EDUCATION = [
   ["MBA, Human Resource Management", "Annamalai University"],

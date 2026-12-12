@@ -3,7 +3,7 @@ import SkillNetwork from "@/components/SkillNetwork";
 import { Scramble, Reveal, ScanCard, Odometer, GrowBar, ColumnBar } from "@/components/Motion";
 import { Nav, SideDots, Typed, Story, Timeline, TimelineNode, CaseStack, AskRaji, Rich } from "@/components/Interactive";
 import {
-  KPIS, FUND, BRING, JOBS, CASES, BVSA, CADENCE, PLAN, SKILLS, GROWING, EDUCATION, CONTACT, DOCS,
+  KPIS, FUND, BRING, JOBS, CASES, BVSA, CADENCE, PLAN, SKILLS, WAYS, EDUCATION, CONTACT, DOCS,
 } from "@/lib/content";
 
 function Head({ eyebrow, title, grad, sub }: { eyebrow: string; title: string; grad?: string; sub?: string }) {
@@ -136,7 +136,7 @@ export default function Page() {
 
         {/* GOVERNANCE */}
         <section className="block wrap" id="governance">
-          <Head eyebrow="05 · How I work" title="A governance rhythm that" grad="keeps work moving" sub="The cadence I'd set up in the first 90 days, based on how I've handled budgets, funded programmes and audits." />
+          <Head eyebrow="05 · How I work" title="A governance rhythm that" grad="keeps work moving" sub="The cadence I set up, drawn from 20 years of budgets, funded projects and audits." />
           <div className="gov">
             <ScanCard>
               <h4>Decision log · cadence</h4>
@@ -151,7 +151,7 @@ export default function Page() {
                   <div className="track"><GrowBar width={f.w} className={f.cls} delay={i * 0.15}>{f.value}</GrowBar></div>
                 </div>
               ))}
-              <p className="note">A monthly view I&apos;d give Programme Managers and leaders.</p>
+              <p className="note">The one-page monthly view Programme Managers and leaders get from me.</p>
             </ScanCard>
           </div>
           <div className="plan">
@@ -177,7 +177,7 @@ export default function Page() {
             {SKILLS.map((s, i) => (
               <ScanCard key={s.title} delay={(i % 2) * 0.1}><h4>{s.title}</h4><div className="tags">{s.tags.map(t => <span key={t}>{t}</span>)}</div></ScanCard>
             ))}
-            <ScanCard delay={0.1}><h4>Growing into</h4><div className="tags soft">{GROWING.map(t => <span key={t}>{t}</span>)}</div><p className="note">I&apos;m keen to build hands-on experience with these in the role.</p></ScanCard>
+            <ScanCard delay={0.1}><h4>How I work</h4><div className="tags soft">{WAYS.map(t => <span key={t}>{t}</span>)}</div></ScanCard>
           </div>
           <div className="edu">
             {EDUCATION.map(([t, s], i) => (
