@@ -193,13 +193,13 @@ LETTER = [
 
     "## What I would bring to your team",
 
-    "<b>Financial ownership and practical controls.</b> At Sivanandha Corporation, a steel-trading business, I managed "
+    "Financial ownership and practical controls. At Sivanandha Corporation, a steel-trading business, I managed "
     "daily accounts, cash and fund flow, customer and supplier ledgers, credit and collection follow-up, wages, "
     "inventory and audit records. I supported more than 200 customer accounts and introduced Tally-based accounting and "
     "stock records. The work required careful coordination between customer requirements, available stock, production "
     "activities, payments and documentation. It taught me to see both the numbers and the operations behind them.",
 
-    "<b>Project coordination and responsible fund utilisation.</b> At SASTIK/SWESTIC, I combined my accountant "
+    "Project coordination and responsible fund utilisation. At SASTIK/SWESTIC, I combined my accountant "
     "responsibilities with coordination of approximately seven community and public-health programmes. I worked with "
     "programme leadership, field teams, government offices, hospitals and funding stakeholders to follow projects from "
     "planning to implementation. I monitored budgets, tracked funds and payroll, collected quotations, followed up on "
@@ -208,14 +208,14 @@ LETTER = [
     "and audit documentation. These experiences closely connect with your need for visibility into project progress, "
     "fund utilisation, risks and follow-up actions.",
 
-    "<b>People, systems and change.</b> Since 2012, my work at Atlas Development Corporation and its successor, CliniSys "
+    "People, systems and change. Since 2012, my work at Atlas Development Corporation and its successor, CliniSys "
     "India Private Limited, has expanded into HR administration, employee lifecycle management, benefits, procurement, "
     "facilities, government compliance and global HRIS and compensation analytics. I supported documentation and "
     "regulatory follow-through during acquisition and company-name changes. More recently, I have worked with US and "
     "global colleagues, maintaining data in systems including UKG and HiBob, supporting compensation reporting and "
     "audits, improving processes and helping teams complete work across organisational boundaries.",
 
-    "<b>Procurement with purpose.</b> Across these roles, I have worked with operational requirements, supplier "
+    "Procurement with purpose. Across these roles, I have worked with operational requirements, supplier "
     "quotations, purchasing documentation, approvals, payment follow-up and record maintenance. My focus has been on "
     "matching what is purchased to the actual business or programme requirement, ensuring that the relevant evidence is "
     "available and that stakeholders know what action is needed next.",
@@ -240,26 +240,30 @@ LETTER = [
 ]
 
 
+PHONE = "+91 78069 98019"
+
+
 def cover_letter():
+    """Same format as the Word letter (name, contact line, date, recipient, subject, two sub-headings),
+    in the portfolio's fonts and colours."""
     doc = SimpleDocTemplate(str(OUT / "Rajeswari_Govindhan_Cover_Letter.pdf"), pagesize=A4,
-                            leftMargin=20 * mm, rightMargin=20 * mm, topMargin=16 * mm, bottomMargin=16 * mm,
+                            leftMargin=20 * mm, rightMargin=20 * mm, topMargin=18 * mm, bottomMargin=18 * mm,
                             title=f"{NAME} - Cover letter", author=NAME,
                             subject="Associate Lead - Finance PMO (Level 7), Requisition 349764")
-    st = []
-    header(st, "Accounting &nbsp;|&nbsp; People Operations &nbsp;|&nbsp; Project Coordination &nbsp;|&nbsp; HRIS &amp; Analytics")
-    st.append(Spacer(1, 6))
-    st.append(Paragraph(LETTER_DATE, S["letter"]))
-    st.append(Paragraph("Hiring Manager<br/>GBS Sustainability<br/>Novo Nordisk, Bengaluru", S["letter"]))
-    st.append(Paragraph("<b>Subject: Associate Lead - Finance PMO (Level 7) | Requisition 349764</b>", S["letter"]))
-    st.append(Paragraph("Dear Hiring Manager,", S["letter"]))
+    sub = ParagraphStyle("sub", fontName="Helvetica-Bold", fontSize=12.5, leading=16, textColor=NAVY,
+                         spaceBefore=6, spaceAfter=5)
+    st = [Paragraph(NAME.upper(), S["name"]),
+          HRFlowable(width="100%", thickness=2, color=TEAL, spaceBefore=2, spaceAfter=8),
+          Paragraph(f'Chennai, India &nbsp;|&nbsp; {PHONE} &nbsp;|&nbsp; '
+                    f'<a href="mailto:{EMAIL}" color="#0f8f80">{EMAIL}</a>', S["letter"]),
+          Paragraph(LETTER_DATE, S["letter"]),
+          Paragraph("Hiring Manager<br/>GBS Sustainability<br/>Novo Nordisk, Bengaluru", S["letter"]),
+          Paragraph("Subject: Associate Lead - Finance PMO (Level 7) | Requisition 349764", S["letter"]),
+          Paragraph("Dear Hiring Manager,", S["letter"])]
     for p in LETTER:
-        if p.startswith("## "):
-            st.append(Paragraph(p[3:], S["h"]))
-        else:
-            st.append(Paragraph(p, S["letter"]))
-    st.append(Spacer(1, 4))
-    st.append(Paragraph(f"Sincerely,<br/><br/><b>{NAME}</b>", S["letter"]))
-    doc.build(st, onFirstPage=footer, onLaterPages=footer)
+        st.append(Paragraph(p[3:], sub) if p.startswith("## ") else Paragraph(p, S["letter"]))
+    st.append(Paragraph(f"Sincerely,<br/>{NAME}", S["letter"]))
+    doc.build(st)
 
 
 if __name__ == "__main__":
