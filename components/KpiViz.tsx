@@ -6,7 +6,7 @@ import { useReady } from "@/lib/ready";
 
 // Small animated graphics for the key-number tiles. The SVGs draw themselves (CSS in
 // globals.css under "KPI tiles") once the tile is in view and the opening loader has gone.
-export type VizKind = "timeline" | "bars" | "ledger" | "globe";
+export type VizKind = "timeline" | "bars" | "ledger" | "globe" | "ring";
 
 function Art({ kind }: { kind: VizKind }) {
   switch (kind) {
@@ -50,6 +50,17 @@ function Art({ kind }: { kind: VizKind }) {
           <circle className="kv-pop" cx="18" cy="30" r="4" style={{ transitionDelay: ".2s" }} />
           <circle className="kv-pop" cx="78" cy="30" r="4" style={{ transitionDelay: ".9s" }} />
           <circle className="kv-pulse" r="2.6"><animateMotion dur="2.6s" repeatCount="indefinite" path="M18 30 Q48 -6 78 30" /></circle>
+        </svg>
+      );
+    case "ring": // five functions as five segments of one ring, lighting up in turn
+      return (
+        <svg viewBox="0 0 96 44">
+          <circle className="kv-track" cx="48" cy="22" r="17" />
+          {[0, 1, 2, 3, 4].map(i => (
+            <circle key={i} className={`kv-seg s${i}`} cx="48" cy="22" r="17" pathLength={100}
+              style={{ strokeDashoffset: -i * 20, transitionDelay: `${0.2 + i * 0.22}s` }} />
+          ))}
+          <circle className="kv-pop kv-now" cx="48" cy="22" r="4" style={{ transitionDelay: "1.3s" }} />
         </svg>
       );
   }

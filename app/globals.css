@@ -377,3 +377,7 @@ html[data-boot="done"] .boot-stage{transform:scale(1.12);filter:blur(4px)}
   .kv .kv-draw,.kv .kv-line,.kv .kv-tick,.kv .kv-arc{stroke-dashoffset:0}.kv .kv-pop{transform:none}.kv .kv-bar{transform:none}
   .kpi:hover{translate:none}
 }
+.kv-seg{fill:none;stroke-width:4;stroke-dasharray:0 100;transform-origin:48px 22px;transform:rotate(-90deg);transition:stroke-dasharray .6s var(--ease)}
+.kv-seg.s0{stroke:#2dd4bf}.kv-seg.s1{stroke:#38bdf8}.kv-seg.s2{stroke:#60a5fa}.kv-seg.s3{stroke:#818cf8}.kv-seg.s4{stroke:#a78bfa}
+.kv.on .kv-seg{stroke-dasharray:17 83}
+@media (prefers-reduced-motion:reduce){.kv .kv-seg{stroke-dasharray:17 83}}
