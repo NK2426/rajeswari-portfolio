@@ -305,3 +305,39 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding:24px;border-t
 @media (prefers-reduced-motion:reduce){
   *,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
+
+/* ============ Boot loader (components/BootLoader.tsx) ============ */
+.boot{display:none}
+html[data-boot] .boot{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,#0b1a33 0%,var(--bg) 60%);transition:opacity .7s var(--ease),visibility .7s}
+html[data-boot="on"] body{overflow:hidden}
+html[data-boot="done"] .boot{opacity:0;visibility:hidden;pointer-events:none}
+html[data-boot="done"] .boot-stage{transform:scale(1.12);filter:blur(4px)}
+.boot-stage{display:grid;justify-items:center;gap:26px;transition:transform .7s var(--ease),filter .7s}
+.boot-svg{width:min(200px,46vw);height:auto;overflow:visible;filter:drop-shadow(0 0 22px rgba(45,212,191,.25))}
+.boot-track{fill:none;stroke:rgba(96,165,250,.14);stroke-width:4}
+.boot-ring{fill:none;stroke:url(#boot-g);stroke-width:4;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;transform-origin:60px 60px;transform:rotate(-90deg);animation:boot-ring 2s var(--ease) infinite}
+.boot-orbit{fill:none;stroke:rgba(167,139,250,.35);stroke-width:1;stroke-dasharray:2 4;transform-origin:60px 60px;animation:boot-spin 6s linear infinite}
+.boot-bar{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0);animation:boot-bar 2s var(--ease) infinite}
+.boot-bar.b{fill:rgba(45,212,191,.85)}
+.boot-bar.a{fill:rgba(96,165,250,.85)}
+.boot-base{stroke:rgba(230,241,255,.35);stroke-width:1.2;stroke-linecap:round}
+.boot-leaf .stem{fill:none;stroke:#4ade80;stroke-width:1.6;stroke-linecap:round;stroke-dasharray:16;stroke-dashoffset:16;animation:boot-stem 2s ease-out infinite}
+.boot-leaf .leaf{fill:#4ade80;opacity:.9;transform-box:fill-box;transform-origin:0% 100%;transform:scale(0) rotate(-25deg);animation:boot-leaf 2s var(--ease) infinite}
+.boot-leaf .leaf.l2{fill:#2dd4bf;transform-origin:100% 50%;animation-delay:.12s}
+.boot-steps{position:relative;display:flex;justify-content:space-between;width:min(170px,40vw)}
+.boot-steps:before,.boot-steps:after{content:"";position:absolute;left:4px;right:4px;top:50%;height:2px;margin-top:-1px;border-radius:2px;background:rgba(96,165,250,.18)}
+.boot-steps:after{background:var(--grad);transform-origin:left;transform:scaleX(0);animation:boot-track 2s var(--ease) infinite}
+.boot-steps i{position:relative;z-index:1;width:9px;height:9px;border-radius:50%;background:#10203d;border:1.5px solid rgba(96,165,250,.4);animation:boot-dot 2s ease infinite}
+.boot-steps i:nth-child(2){animation-delay:.4s}.boot-steps i:nth-child(3){animation-delay:.8s}.boot-steps i:nth-child(4){animation-delay:1.2s}
+@keyframes boot-ring{0%{stroke-dashoffset:100}70%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes boot-spin{to{transform:rotate(360deg)}}
+@keyframes boot-bar{0%{transform:scaleY(0)}45%,85%{transform:scaleY(1)}100%{transform:scaleY(0)}}
+@keyframes boot-stem{0%,35%{stroke-dashoffset:16}60%,88%{stroke-dashoffset:0}100%{stroke-dashoffset:16}}
+@keyframes boot-leaf{0%,50%{transform:scale(0) rotate(-25deg)}70%,88%{transform:scale(1) rotate(0)}100%{transform:scale(0) rotate(-25deg)}}
+@keyframes boot-track{0%{transform:scaleX(0)}75%,88%{transform:scaleX(1)}100%{transform:scaleX(1);opacity:0}}
+@keyframes boot-dot{0%,10%{background:#10203d;border-color:rgba(96,165,250,.4);box-shadow:none}25%,85%{background:var(--accent);border-color:var(--accent);box-shadow:0 0 10px rgba(45,212,191,.7)}100%{background:#10203d;border-color:rgba(96,165,250,.4)}}
+@media (prefers-reduced-motion:reduce){
+  .boot-ring{animation:none;stroke-dashoffset:25}.boot-orbit{animation:none}
+  .boot-bar,.boot-leaf .leaf{animation:none;transform:none}.boot-leaf .stem{animation:none;stroke-dashoffset:0}
+  .boot-steps:after{animation:none;transform:scaleX(.66)}.boot-steps i{animation:none}
+}

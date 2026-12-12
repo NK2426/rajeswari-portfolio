@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { motion, AnimatePresence, useReducedMotion, useScroll, useTransform, type MotionValue } from "framer-motion";
 import { NAV, SECTIONS, TYPED, QA, CHAPTERS, DOCS } from "@/lib/content";
+import { useReady } from "@/lib/ready";
 import { DrawLine } from "./Motion";
 
 /** Renders **bold** markers as <b>. */
@@ -61,9 +62,11 @@ export function SideDots() {
 /* ---------- Typing line that cycles through phrases ---------- */
 export function Typed() {
   const reduce = useReducedMotion();
+  const ready = useReady();
   const [text, setText] = useState("");
   useEffect(() => {
     if (reduce) { setText(TYPED[1]); return; }
+    if (!ready) return;
     let li = 0, ci = 0, del = false, t: ReturnType<typeof setTimeout>;
     const tick = () => {
       const line = TYPED[li];
@@ -79,7 +82,7 @@ export function Typed() {
     };
     t = setTimeout(tick, 1800);
     return () => clearTimeout(t);
-  }, [reduce]);
+  }, [reduce, ready]);
   return <p className="typed" aria-label={TYPED[1]}>{text}<span className="caret">▋</span></p>;
 }
 

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useReady } from "@/lib/ready";
 import { motion, useInView, useReducedMotion, useScroll, useSpring, useTransform, type Variants } from "framer-motion";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
@@ -14,6 +15,7 @@ export function Scramble({ text, grad = "", as = "h2", className, onMount = fals
   const ref = useRef<HTMLElement>(null);
   const inView = useInView(ref, { once: true, amount: 0.5 });
   const reduce = useReducedMotion();
+  const ready = useReady();
   const [out, setOut] = useState(full);
   const [visible, setVisible] = useState(false);
   // A ref, not state: changing state here would re-run this effect and its cleanup
@@ -22,7 +24,7 @@ export function Scramble({ text, grad = "", as = "h2", className, onMount = fals
 
   useEffect(() => {
     if (reduce) { setOut(full); setVisible(true); return; }
-    if (!(onMount || inView) || running.current) return;
+    if (!ready || !(onMount || inView) || running.current) return;
     running.current = true;
     setVisible(true);
     let raf = 0, finished = false;
@@ -41,7 +43,7 @@ export function Scramble({ text, grad = "", as = "h2", className, onMount = fals
       // Interrupted (e.g. React re-mount in dev): show the real text and allow a restart.
       if (!finished) { setOut(full); running.current = false; }
     };
-  }, [inView, onMount, reduce, full, delay, speed]);
+  }, [ready, inView, onMount, reduce, full, delay, speed]);
 
   const Tag = as as "h2";
   const hidden = !reduce && !visible;
@@ -63,10 +65,13 @@ const REVEAL: Record<RV, Variants> = {
 };
 export function Reveal({ children, delay = 0, className, variant = "up" }: { children: ReactNode; delay?: number; className?: string; variant?: RV }) {
   const reduce = useReducedMotion();
+  const ref = useRef<HTMLDivElement>(null);
+  const inView = useInView(ref, { once: true, amount: 0.2 });
+  const ready = useReady();
   if (reduce) return <div className={className}>{children}</div>;
   return (
-    <motion.div className={className} variants={REVEAL[variant]} initial="hidden" whileInView="show"
-      viewport={{ once: true, amount: 0.2 }} transition={{ duration: 0.8, ease: EASE, delay }}>
+    <motion.div ref={ref} className={className} variants={REVEAL[variant]} initial="hidden" animate={inView && ready ? "show" : "hidden"}
+      transition={{ duration: 0.8, ease: EASE, delay }}>
       {children}
     </motion.div>
   );
