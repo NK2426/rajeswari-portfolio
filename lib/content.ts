@@ -67,10 +67,10 @@ export const CONTACT = {
 // Key numbers under the hero. viz picks the mini graphic (components/KpiViz.tsx);
 // proof says where the number comes from and shows on hover.
 export const KPIS = [
-  { label: "Years of experience", count: 20, suffix: "+", tag: "From ledgers to global HRIS", viz: "timeline", proof: "Sivanandha · SWESTIC · Isha · CliniSys" },
-  { label: "Projects handled", count: 15, suffix: "+", tag: "Budgets tracked from plan to delivery", viz: "bars", proof: "Funded NGO and business projects" },
-  { label: "Customer accounts", count: 200, suffix: "+", tag: "Ledgers, credit and collections managed", viz: "ledger", proof: "Sivanandha Corporation · steel trading" },
-  { label: "Core functions", count: 5, suffix: "", tag: "Finance, project management, HR, compliance and analytics", viz: "ring", proof: "Steel trading · NGOs · healthcare software" },
+  { label: "Years of Experience", count: 20, suffix: "+", tag: "From Ledgers to Global HRIS", viz: "timeline", proof: "Sivanandha · SWESTIC · Isha · CliniSys" },
+  { label: "Projects Handled", count: 15, suffix: "+", tag: "Budgets Tracked from Plan to Delivery", viz: "bars", proof: "Funded NGO and business projects" },
+  { label: "Customer Accounts", count: 200, suffix: "+", tag: "Ledgers, Credit and Collections Managed", viz: "ledger", proof: "Sivanandha Corporation · steel trading" },
+  { label: "Core Functions", count: 5, suffix: "", tag: "Finance, Project Management, HR, Compliance and Analytics", viz: "ring", proof: "Steel trading · NGOs · healthcare software" },
 ] as const;
 
 export const FUND = [

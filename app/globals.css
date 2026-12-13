@@ -122,7 +122,7 @@ h4{font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color
 
 /* KPIs */
 .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-20px}
-.kpi .k{font:11px var(--mono);color:#5eead4;letter-spacing:.1em;text-transform:uppercase}
+.kpi .k{font:600 13px var(--sans);color:#5eead4;letter-spacing:.01em}
 .kpi .v{font-size:38px;font-weight:700;margin:6px 0 2px;line-height:1.15}
 .kpi .d{font-size:13px;color:var(--muted)}
 .kpi .bar{height:4px;background:rgba(96,165,250,.12);border-radius:4px;margin-top:14px;overflow:hidden}
