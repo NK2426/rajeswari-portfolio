@@ -52,7 +52,7 @@ def header(story, subtitle):
     story.append(Paragraph(subtitle, S["tag"]))
     story.append(Spacer(1, 3))
     story.append(Paragraph(
-        f'Chennai, India &nbsp;|&nbsp; <a href="mailto:{EMAIL}" color="#0f8f80">{EMAIL}</a>'
+        f'Dindigul, Tamil Nadu, India &nbsp;|&nbsp; <a href="mailto:{EMAIL}" color="#0f8f80">{EMAIL}</a>'
         f' &nbsp;|&nbsp; <a href="https://www.{LINKEDIN}" color="#0f8f80">{LINKEDIN}</a>'
         f' &nbsp;|&nbsp; <a href="https://{SITE}" color="#0f8f80">{SITE}</a>', S["contact"]))
     story.append(Spacer(1, 6))
@@ -89,30 +89,35 @@ def resume():
     doc = SimpleDocTemplate(str(OUT / "Rajeswari_Govindhan_Resume.pdf"), pagesize=A4,
                             leftMargin=16 * mm, rightMargin=16 * mm, topMargin=14 * mm, bottomMargin=16 * mm,
                             title=f"{NAME} - Resume", author=NAME,
-                            subject="Accounting, people operations, project coordination, HRIS and analytics")
+                            subject="Finance and accounts, financial reporting, budget and cost tracking, project coordination")
     st = []
-    header(st, "Accounting &nbsp;|&nbsp; People Operations &nbsp;|&nbsp; Project Coordination &nbsp;|&nbsp; HRIS &amp; Analytics")
+    header(st, "Finance &amp; Accounts &nbsp;|&nbsp; Financial Reporting &nbsp;|&nbsp; Budget &amp; Cost Tracking &nbsp;|&nbsp; Project Coordination")
 
     section(st, "Professional profile")
     st.append(Paragraph(
-        "Versatile business operations professional with 20+ years of experience across accounting and finance "
-        "administration, NGO programme coordination, HR and people operations, office and facilities management, "
-        "compliance, procurement and HR systems. Experienced in managing day-to-day financial records, budgets, cash and "
-        "fund flow, audit support, employee services, compensation reporting and stakeholder relationships. Progressed "
-        "from hands-on accounting roles to cross-functional operational and HRIS responsibilities, collaborating with "
-        "India, US and global teams. Known for structured documentation, practical problem-solving, dependable "
-        "follow-through and adapting to changing organisational needs.", S["body"]))
+        "Finance, accounts and business operations professional with 20+ years of experience across accounting, financial "
+        "administration, budgeting, procurement, project coordination, statutory and government compliance, and corporate "
+        "operations. Hands-on experience in cash book and ledger maintenance, payment and receipt processing, purchase orders, "
+        "quotation review and verification, invoice controls, budget monitoring, month-end closing support, accruals, "
+        "reconciliations, fund utilisation and financial reporting. Experienced in coordinating purchase and sales invoice "
+        "reporting with Special Economic Zone (SEZ) authorities, government-office submissions, periodic tax reports and licence "
+        "applications/renewals. Also brings facilities and housekeeping oversight, employee benefits administration, training "
+        "coordination, global team collaboration and CSR programme budget coordination. Known for structured documentation, "
+        "stakeholder communication, analytical follow-through and reliable execution.", S["body"]))
 
     section(st, "Areas of expertise")
     comp = [
-        ("Finance", "Accounting and financial controls; cash/fund flow, budgets and expenditure; payroll, wages and "
-         "benefits; audits and record management"),
-        ("Programmes and operations", "NGO project coordination; procurement, vendors and facilities; government "
-         "portals, licences and compliance; process improvement and training"),
-        ("People and data", "HR operations and employee lifecycle; recruitment and employee relations; HRIS, "
-         "compensation analytics and reporting"),
-        ("Systems", "Tally ERP 9, UKG, HiBob, IBM Cognos, Salesforce, applicant tracking systems (ATS), HR/payroll and "
-         "government compliance portals"),
+        ("Finance and accounts", "Accounting and financial administration; cash book and ledger maintenance; payment and "
+         "receipt processing; month-end closing support; accruals and account reconciliations; fund utilisation and "
+         "financial reporting; audit documentation"),
+        ("Budgets and procurement", "Budgeting, cost tracking and expenditure monitoring; purchase orders and procurement "
+         "coordination; quotation sourcing, review and verification; vendor and stakeholder management"),
+        ("Compliance", "Purchase/sales invoices and SEZ reporting; periodic tax reports and statutory compliance coordination; "
+         "licence applications and renewals"),
+        ("Operations", "Facilities, housekeeping and office maintenance; training and cross-cultural team coordination; CSR "
+         "activity and budget coordination"),
+        ("Systems and tools", "Tally ERP 9, Microsoft Excel, Microsoft PowerPoint, UKG, HiBob, IBM Cognos, Salesforce, Team "
+         "Tailor, applicant tracking systems (ATS), HR/payroll and government compliance portals"),
     ]
     rows = [[Paragraph(a, S["cell_h"]), Paragraph(b, S["cell"])] for a, b in comp]
     t = Table(rows, colWidths=["30%", "70%"])
@@ -123,50 +128,68 @@ def resume():
     st.append(t)
 
     section(st, "Professional experience")
-    st.append(job("HR, Administration, HRIS and Compensation",
+    st.append(job("People Operations Specialist",
                   "CliniSys India Private Limited (formerly Atlas Development Corporation)", "May 2012 - Present", [
-        "Progressive responsibilities in HR and administration, facilities, people operations, HRIS and compensation; "
-        "most recently working in operations support and with US/global teams.",
-        "<b>People operations:</b> supported end-to-end employee lifecycle activities including recruitment "
-        "coordination, onboarding, employee records, leave, benefits, insurance, employee queries, performance review "
-        "processes and separations.",
-        "<b>HRIS and analytics:</b> maintained and reviewed employee data across UKG, HiBob and related platforms; "
-        "supported reporting, compensation analysis, regional compensation audits, salary benchmarking and annual "
-        "reward/benefit cycles.",
-        "<b>Administration and facilities:</b> coordinated office operations, procurement, suppliers, housekeeping, "
-        "workplace services and administrative budgets.",
-        "<b>Compliance and corporate changes:</b> managed documentation and follow-up with government departments, "
-        "licences, renewals, statutory portals and SEZ-related records; supported acquisition and company-name "
-        "transitions.",
-        "<b>Process and stakeholder coordination:</b> documented procedures, trained users, implemented system/process "
-        "improvements and partnered with US and global colleagues to maintain data quality and complete actions on time.",
+        "Progressive responsibilities across finance and accounts administration, procurement, statutory and SEZ compliance, "
+        "facilities and office administration, employee services and global team coordination.",
+        "<b>Finance and accounts administration:</b> maintained cash book and ledger records; coordinated payment and receipt "
+        "processes, supporting documentation and follow-up to ensure accurate and timely transaction processing.",
+        "<b>Procurement and budget coordination:</b> coordinated procurement requirements, quotation collection, "
+        "comparison/review and verification, purchase requisitions and purchase order processes; monitored administrative "
+        "budgets, vendor documentation, purchases and related payments.",
+        "<b>Invoices, SEZ and statutory reporting:</b> coordinated purchase and sales invoice documentation and periodic "
+        "reporting to the Special Economic Zone (SEZ) office; prepared and followed up on required submissions to SEZ and "
+        "other government departments. Coordinated monthly, quarterly and annual tax-report submissions with the relevant "
+        "teams and maintained supporting records.",
+        "<b>Government compliance and licences:</b> liaised with various government offices; coordinated licence "
+        "applications, renewals and related documentation, statutory portal updates and compliance follow-ups; supported "
+        "corporate documentation and company-name/acquisition transitions.",
+        "<b>Training and global team collaboration:</b> coordinated training programmes, including soft-skills and other "
+        "functional sessions; supported visiting global teams, cross-cultural collaboration, knowledge sharing and "
+        "coordination with colleagues across locations; provided training and operational guidance to team members.",
+        "<b>Employee engagement and CSR:</b> coordinated employee engagement and team-building activities; supported CSR "
+        "initiatives including school visits, coordinating fund allocation, tracking activity-related spending against the "
+        "approved purpose/budget and maintaining supporting records.",
+        "<b>People operations and reporting:</b> supported employee lifecycle administration, benefits coordination, HRIS "
+        "data maintenance and reporting; worked with internal stakeholders to maintain accurate records.",
+        "<b>Facilities and corporate administration:</b> oversaw office administration, housekeeping, office maintenance, "
+        "workplace services, suppliers and related operational requirements; coordinated employee insurance, benefits and "
+        "welfare administration.",
     ]))
-    st.append(job("Accountant", "Isha Outreach / Isha Foundation", "Sep 2010 - May 2012", [
-        "Handled daily accounting entries, cash and fund-flow records, supporting vouchers and financial documentation "
-        "for funded and government-linked programmes.",
-        "Worked with programme managers on budget proposals, expenditure monitoring, financial reporting and audit "
-        "preparation; supported project staff administration and compliance.",
+    st.append(job("Accountant", "Isha Outreach", "Sep 2010 - May 2012", [
+        "Maintained day-to-day accounting entries, cash and fund-flow records, vouchers and supporting financial documents "
+        "for funded and government-linked programmes; supported month-end closing activities, account reconciliations and "
+        "accrual documentation, and organised records for review and audit.",
+        "Coordinated with programme managers on budget proposals, programme-wise expenditure monitoring and "
+        "budget-versus-actual reviews; tracked fund utilisation, prepared financial reporting inputs and supported audit "
+        "preparation, programme administration and compliance documentation.",
     ]))
-    st.append(job("Accountant and Project Coordination", "SASTIK / SWESTIC (community-development NGO)",
-                  "Oct 2007 - Sep 2010", [
-        "Combined accounting with coordination of approximately seven programmes covering tuberculosis, "
+    st.append(job("Accountant and Project Coordination", "SWESTIC (community-development NGO)", "Oct 2007 - Sep 2010", [
+        "Combined accounting and project coordination for approximately seven programmes covering tuberculosis, "
         "HIV/AIDS-related community services, women's self-help groups and community development.",
-        "Tracked project budgets, funding receipts, fund utilisation, payroll, quotations, expenditure evidence and "
-        "audit records; coordinated programme requirements with the director and field teams.",
-        "Visited project locations and liaised with funders, government departments, hospitals and beneficiaries; "
-        "supported staff training, implementation follow-up and stakeholder reporting.",
+        "Monitored programme budgets, funding receipts, cash/fund flow and fund utilisation; maintained payroll records, "
+        "quotations, bills and expenditure evidence. Supported month-end account reviews, reconciliations, accrual records "
+        "and budget-versus-actual tracking; compiled programme financial information and audit records and coordinated "
+        "follow-up with the director and field teams.",
+        "Visited project locations and liaised with funders, government departments, hospitals and beneficiaries; followed "
+        "up on programme activities, documentation, staff training and implementation progress, and supported stakeholder "
+        "updates.",
     ]))
     st.append(job("Accountant", "Sivanandha Corporation", "Jun 2005 - Sep 2007", [
-        "Managed daybooks, cash flow, customer and supplier ledgers, collections, credit and repayment follow-up, "
-        "payments, profit-and-loss records and banking for a steel-trading business serving 200+ customers.",
-        "Administered salary and weekly wage records for employees and labourers; maintained inventory, vouchers, bills, "
-        "audit documentation and sales/service tax-related records.",
-        "Introduced Tally-based accounting and stock records alongside manual controls; coordinated custom steel-cutting "
-        "orders from customer specifications through production and dispatch verification.",
+        "Maintained daybooks, cash and bank records, customer and supplier ledgers, collections, credit and repayment "
+        "follow-up, payment records and profit-and-loss information; supported periodic account reconciliations and "
+        "month-end financial closing for a steel-trading business serving 200+ customers.",
+        "Handled salary and weekly wage records for employees and labourers; maintained inventory records, vouchers, bills "
+        "and supporting documents, tracked expenses against business requirements, and assisted with audit and "
+        "sales/service tax-related records.",
+        "Introduced Tally-based accounting and stock records alongside manual controls; supported more consistent "
+        "transaction and inventory tracking, and coordinated custom steel-cutting orders from customer specifications "
+        "through production and dispatch verification.",
     ]))
 
     section(st, "Education and professional learning")
     st.append(bullets([
+        "<b>MBA, Business Analytics</b> (pursuing) - Manipal University Jaipur",
         "<b>MBA, Human Resource Management</b> - Annamalai University",
         "<b>B.Sc., Mathematics</b> - Madurai Kamaraj University",
         "Know Your Numbers (Accounting, Finance and Taxation); Diploma in Cooperative Management; Diploma in Office "
@@ -175,68 +198,45 @@ def resume():
     doc.build(st, onFirstPage=footer, onLaterPages=footer)
 
 
-# Word for word from Rajeswari_Govindhan_Employer_Connection_Cover_Letter.docx (dated 12 December 2026).
-# Lines starting with "## " are sub-headings. Dashes and quotes are plain ASCII for the built-in PDF fonts.
-LETTER_DATE = "12 December 2026"
+# Based on Nova_Finance_PMO_Cover_Letter.docx (14 December 2026), tightened: "Nova" corrected to Novo Nordisk,
+# a name/contact header and date added, and the paragraphs about other organisations turned toward her own work.
+# Lines starting with "## " are sub-headings; "- " lines are bullets. Plain ASCII for the built-in PDF fonts.
+LETTER_DATE = "14 December 2026"
 LETTER = [
-    "The strongest lesson from my career is that good operations depend on more than completing individual tasks. "
-    "They depend on knowing where funds are going, what teams need, which commitments are outstanding and whether "
-    "leaders can trust the information in front of them. That is why the Associate Lead - Finance PMO opportunity in "
-    "Novo Nordisk's Sustainability team interests me. It brings together the financial discipline, project "
-    "coordination, people management and operational follow-through that have shaped my career.",
+    "I am writing to apply for the Associate Lead - Finance PMO position at Novo Nordisk. I bring more than 20 years of "
+    "experience in finance and accounts, financial administration, fund management, reporting and organisational "
+    "coordination, and I want to apply that experience in an organisation that brings together operational excellence "
+    "and meaningful social impact.",
 
-    "I bring more than 20 years of experience across accounting, community programmes and business operations. My "
-    "background is not limited to one function. I have managed financial records and payments, coordinated funded "
-    "projects, supported procurement and audit processes, administered employee services and worked with global "
-    "colleagues on HR systems and analytics. This breadth helps me understand how financial decisions affect people, "
-    "suppliers, projects and delivery.",
+    "My career has been spent in organisations whose work matters beyond the balance sheet. At SWESTIC and Isha Outreach, "
+    "I managed the accounts, budgets and fund utilisation of community-development and healthcare programmes, where the "
+    "effective use of every rupee translated directly into services for communities. At CliniSys, a healthcare and "
+    "life-sciences technology company whose laboratory informatics and diagnostic software support better healthcare "
+    "outcomes, I handle finance and accounts administration, procurement, SEZ and statutory reporting, and CSR budget "
+    "coordination.",
 
-    "## What I would bring to your team",
+    "What draws me to Novo Nordisk is the opportunity to connect my professional experience with an organisation that "
+    "values social responsibility and community development. Giving back to society through my work has always been one "
+    "of the most meaningful parts of my career, and contributing through financial and operational responsibilities to "
+    "initiatives that improve people's lives gives that work a greater sense of purpose.",
 
-    "Financial ownership and practical controls. At Sivanandha Corporation, a steel-trading business, I managed "
-    "daily accounts, cash and fund flow, customer and supplier ledgers, credit and collection follow-up, wages, "
-    "inventory and audit records. I supported more than 200 customer accounts and introduced Tally-based accounting and "
-    "stock records. The work required careful coordination between customer requirements, available stock, production "
-    "activities, payments and documentation. It taught me to see both the numbers and the operations behind them.",
+    "From a Finance PMO perspective, my experience in managing financial transactions, coordinating fund flows, supporting "
+    "month-end closing, accruals and reconciliations, maintaining financial records and preparing reporting equips me to "
+    "contribute directly to project financial management and organisational governance, particularly in:",
 
-    "Project coordination and responsible fund utilisation. At SASTIK/SWESTIC, I combined my accountant "
-    "responsibilities with coordination of approximately seven community and public-health programmes. I worked with "
-    "programme leadership, field teams, government offices, hospitals and funding stakeholders to follow projects from "
-    "planning to implementation. I monitored budgets, tracked funds and payroll, collected quotations, followed up on "
-    "purchasing and payments, maintained audit evidence and supported staff training and field reporting. At Isha "
-    "Outreach, I continued to support funded programmes through accounting, expenditure monitoring, financial reports "
-    "and audit documentation. These experiences closely connect with your need for visibility into project progress, "
-    "fund utilisation, risks and follow-up actions.",
+    "- Project budgeting, financial planning and expenditure monitoring",
+    "- Financial tracking, fund-flow management and utilisation reporting",
+    "- Coordination with project teams, funding agencies and other stakeholders",
+    "- Financial documentation, compliance and reporting",
+    "- Strengthening financial processes, accountability and operational efficiency",
+    "- Supporting management with timely financial information for informed decision-making",
 
-    "People, systems and change. Since 2012, my work at Atlas Development Corporation and its successor, CliniSys "
-    "India Private Limited, has expanded into HR administration, employee lifecycle management, benefits, procurement, "
-    "facilities, government compliance and global HRIS and compensation analytics. I supported documentation and "
-    "regulatory follow-through during acquisition and company-name changes. More recently, I have worked with US and "
-    "global colleagues, maintaining data in systems including UKG and HiBob, supporting compensation reporting and "
-    "audits, improving processes and helping teams complete work across organisational boundaries.",
+    "I see this role as more than a career move. It is a chance to apply my financial and administrative experience to a "
+    "larger purpose, where effective financial management supports meaningful programmes and creates a positive "
+    "difference in society.",
 
-    "Procurement with purpose. Across these roles, I have worked with operational requirements, supplier "
-    "quotations, purchasing documentation, approvals, payment follow-up and record maintenance. My focus has been on "
-    "matching what is purchased to the actual business or programme requirement, ensuring that the relevant evidence is "
-    "available and that stakeholders know what action is needed next.",
-
-    "## Why this role, and why now",
-
-    "I understand that the Sustainability Finance PMO role requires structured project plans, KPI and risk tracking, "
-    "management reporting, budgeting and close collaboration with finance and programme managers. My direct experience "
-    "in accounting, budget monitoring, audits, programme coordination and reporting gives me a practical foundation. I "
-    "would bring an organised approach to documentation, early escalation, clear communication and consistent "
-    "follow-through. I also recognise that formal PMO practices and certain finance activities, such as accruals and "
-    "month-end close, may require further role-specific learning; I would approach those responsibilities with honesty "
-    "and commitment.",
-
-    "What motivates me is the opportunity to make complex work easier for others to manage: turning scattered inputs "
-    "into reliable information, ensuring funds and actions are traceable, and helping programme leaders focus on "
-    "outcomes. I would welcome the opportunity to bring that mindset to Novo Nordisk's Sustainability organisation and "
-    "to grow with the team.",
-
-    "Thank you for considering my application. I would value a conversation about how my experience across finance, "
-    "programme delivery, people operations and systems could contribute to your team.",
+    "Thank you for your time and consideration. I look forward to contributing to Novo Nordisk's mission alongside your "
+    "team, bringing my experience, commitment and collaborative approach to shared goals and positive social impact.",
 ]
 
 
@@ -244,25 +244,31 @@ PHONE = "+91 78069 98019"
 
 
 def cover_letter():
-    """Same format as the Word letter (name, contact line, date, recipient, subject, two sub-headings),
-    in the portfolio's fonts and colours."""
+    """Same structure as the Word letter (subject line, greeting, paragraphs, bullet list), with a name and
+    contact header, in the portfolio's fonts and colours."""
     doc = SimpleDocTemplate(str(OUT / "Rajeswari_Govindhan_Cover_Letter.pdf"), pagesize=A4,
                             leftMargin=20 * mm, rightMargin=20 * mm, topMargin=18 * mm, bottomMargin=18 * mm,
                             title=f"{NAME} - Cover letter", author=NAME,
-                            subject="Associate Lead - Finance PMO (Level 7), Requisition 349764")
-    sub = ParagraphStyle("sub", fontName="Helvetica-Bold", fontSize=12.5, leading=16, textColor=NAVY,
-                         spaceBefore=6, spaceAfter=5)
+                            subject="Associate Lead - Finance PMO (349764), Novo Nordisk")
     st = [Paragraph(NAME.upper(), S["name"]),
           HRFlowable(width="100%", thickness=2, color=TEAL, spaceBefore=2, spaceAfter=8),
-          Paragraph(f'Chennai, India &nbsp;|&nbsp; {PHONE} &nbsp;|&nbsp; '
+          Paragraph(f'Dindigul, Tamil Nadu, India &nbsp;|&nbsp; {PHONE} &nbsp;|&nbsp; '
                     f'<a href="mailto:{EMAIL}" color="#0f8f80">{EMAIL}</a>', S["letter"]),
           Paragraph(LETTER_DATE, S["letter"]),
-          Paragraph("Hiring Manager<br/>GBS Sustainability<br/>Novo Nordisk, Bengaluru", S["letter"]),
-          Paragraph("Subject: Associate Lead - Finance PMO (Level 7) | Requisition 349764", S["letter"]),
-          Paragraph("Dear Hiring Manager,", S["letter"])]
-    for p in LETTER:
-        st.append(Paragraph(p[3:], sub) if p.startswith("## ") else Paragraph(p, S["letter"]))
-    st.append(Paragraph(f"Sincerely,<br/>{NAME}", S["letter"]))
+          Paragraph("<b>Application for the Position of Associate Lead - Finance PMO (349764)</b>", S["letter"]),
+          Paragraph("Dear Hiring Team,", S["letter"])]
+    items = []
+    for p in LETTER + [None]:
+        if p is not None and p.startswith("- "):
+            items.append(p[2:])
+            continue
+        if items:
+            st.append(bullets(items))
+            st.append(Spacer(1, 8))
+            items = []
+        if p is not None:
+            st.append(Paragraph(p, S["letter"]))
+    st.append(Paragraph(f"Yours sincerely,<br/>{NAME}", S["letter"]))
     doc.build(st)
 
 

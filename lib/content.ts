@@ -7,26 +7,26 @@ export const NAV = [
 ];
 
 export const TYPED = [
-  "> analysing 20 years of finance, programme, people and HRIS experience…",
-  "> where funds are going, what's outstanding, what leaders can trust.",
-  "> output: traceable funds, clear actions, steady follow-through.",
+  "> analysing 20 years of finance, accounts and project coordination…",
+  "> budgets, accruals, reconciliations: one clear view for leaders.",
+  "> output: traceable funds, on-time reporting, steady follow-through.",
 ];
 
 // Skills network in the hero: three clusters joined to a central hub.
 export const SKILL_GRAPH = [
-  { name: "Finance", color: "#2dd4bf", skills: ["Cash and fund flow", "Budgets", "Audit support", "Spend monitoring"] },
-  { name: "Coordination", color: "#60a5fa", skills: ["Programme follow-up", "Procurement", "Compliance", "Stakeholders"] },
-  { name: "Analytics", color: "#a78bfa", skills: ["HRIS data", "IBM Cognos", "UKG · HiBob", "Compensation"] },
+  { name: "Finance", color: "#2dd4bf", skills: ["Ledgers and cash book", "Month-end close", "Accruals", "Reconciliations"] },
+  { name: "Projects", color: "#60a5fa", skills: ["Budget vs actual", "Fund utilisation", "Procurement and POs", "Stakeholders"] },
+  { name: "Compliance", color: "#a78bfa", skills: ["SEZ reporting", "Tax reports", "Licences", "Audit records"] },
 ];
 
-// Rotating achievements, all taken from the resume and cover letter.
+// Rotating achievements, all taken from the resume.
 export const ACHIEVEMENTS = [
-  "Coordinated 15+ funded community projects",
+  "Coordinated about seven funded community programmes",
   "Managed 200+ customer accounts in steel trading",
   "Introduced Tally-based accounting and stock records",
-  "Supported an acquisition and company-name change",
-  "Supported regional compensation audits",
-  "Works with India, US and global teams",
+  "Monthly, quarterly and annual tax reporting",
+  "SEZ invoice reporting and licence renewals",
+  "CSR budgets tracked against approved purpose",
 ];
 
 export const SECTIONS = [
@@ -44,17 +44,17 @@ export const SECTIONS = [
 export const CHAPTERS = [
   {
     n: "01", years: "2005 – 2012", title: "The ledger",
-    body: "Seven years as an accountant in a steel-trading business and two community-development NGOs. Daily accounts, fund flow, budgets and audit records taught me to see both the numbers and the operations behind them.",
-    points: ["200+ customer accounts, ledgers and collections", "15+ funded projects coordinated alongside accounting", "Budgets, fund utilisation and audit evidence"],
+    body: "Seven years as an accountant in a steel-trading business and two community-development NGOs. Daily accounts, month-end closing, reconciliations, budgets and audit records taught me to see both the numbers and the operations behind them.",
+    points: ["200+ customer accounts, ledgers and collections", "About seven funded programmes coordinated alongside accounting", "Month-end reviews, accruals and budget vs actual"],
   },
   {
-    n: "02", years: "2012 – today", title: "People and data",
-    body: "At Atlas Development Corporation, now CliniSys India, I moved from HR, administration and facilities into people operations, HRIS and compensation analytics, working with US and global teams through an acquisition and company-name change.",
-    points: ["Employee lifecycle, benefits and compliance", "HRIS data in UKG and HiBob", "Compensation analysis, audits and benchmarking"],
+    n: "02", years: "2012 – today", title: "Operations and compliance",
+    body: "At Atlas Development Corporation, now CliniSys India, my work spans finance and accounts administration, procurement, SEZ and statutory reporting, facilities, CSR and people operations, with US and global teams, through an acquisition and company-name change.",
+    points: ["Cash book, ledgers, payments and receipts", "SEZ invoice reporting and tax submissions", "Procurement, purchase orders and budgets"],
   },
   {
     n: "03", years: "Next", title: "Sustainability",
-    body: "Sustainability programmes need what I've practised for 20 years: knowing where funds are going, which commitments are outstanding, and information leaders can trust. I want to make that work easier to manage.",
+    body: "Sustainability programmes need what I've practised for 20 years: knowing where funds are going, which commitments are outstanding, and information leaders can trust. I want that discipline to support programmes that improve people's lives.",
     points: ["Visibility of project progress and risks", "Traceable fund utilisation", "Clear follow-up actions"],
   },
 ];
@@ -67,10 +67,10 @@ export const CONTACT = {
 // Key numbers under the hero. viz picks the mini graphic (components/KpiViz.tsx);
 // proof says where the number comes from and shows on hover.
 export const KPIS = [
-  { label: "Years of Experience", count: 20, suffix: "+", tag: "From Ledgers to Global HRIS", viz: "timeline", proof: "Sivanandha · SWESTIC · Isha · CliniSys" },
-  { label: "Projects Handled", count: 15, suffix: "+", tag: "Budgets Tracked from Plan to Delivery", viz: "bars", proof: "Funded NGO and business projects" },
+  { label: "Years of Experience", count: 20, suffix: "+", tag: "From Ledgers to Financial Reporting", viz: "timeline", proof: "Sivanandha · SWESTIC · Isha · CliniSys" },
+  { label: "Projects Handled", count: 15, suffix: "+", tag: "Budgets Tracked from Plan to Delivery", viz: "bars", proof: "Career total: NGO programmes, CSR and business projects" },
   { label: "Customer Accounts", count: 200, suffix: "+", tag: "Ledgers, Credit and Collections Managed", viz: "ledger", proof: "Sivanandha Corporation · steel trading" },
-  { label: "Core Functions", count: 5, suffix: "", tag: "Finance, Project Management, HR, Compliance and Analytics", viz: "ring", proof: "Steel trading · NGOs · healthcare software" },
+  { label: "Core Functions", count: 5, suffix: "", tag: "Finance, Project Management, Compliance, Procurement and People Ops", viz: "ring", proof: "Steel trading · NGOs · healthcare software" },
 ] as const;
 
 export const FUND = [
@@ -81,46 +81,47 @@ export const FUND = [
 ];
 
 export const BRING = [
-  { ic: "₹", title: "Financial ownership", body: "Daily accounts, cash and fund flow, customer and supplier ledgers, payments, payroll and audit records. At Sivanandha Corporation I introduced Tally-based accounting and stock records alongside manual controls." },
-  { ic: "◷", title: "Programme coordination", body: "At SWESTIC I coordinated 15+ funded projects alongside accounting, following them from planning to implementation with the director, field teams, funders and government offices." },
-  { ic: "◈", title: "Fund utilisation", body: "Budgets, funding receipts, fund utilisation and expenditure evidence tracked so programme leaders can see where funds stand and what needs action next." },
-  { ic: "▤", title: "Compliance and records", body: "Government departments, licences, renewals, statutory portals and SEZ records, plus documentation and follow-through during an acquisition and company-name change." },
-  { ic: "↗", title: "People, systems and data", body: "Employee data in UKG, HiBob and related platforms; reporting, compensation analysis, regional compensation audits, salary benchmarking and annual reward cycles with US and global teams." },
-  { ic: "⚙", title: "Procurement with purpose", body: "Quotations, purchasing documents, approvals and payment follow-up, matching what is bought to the real business or programme need and keeping the evidence available." },
+  { ic: "₹", title: "Accounts and month-end", body: "Cash book, ledgers, payments and receipts, with month-end closing support, accruals and account reconciliations. At Sivanandha Corporation I introduced Tally-based accounting and stock records alongside manual controls." },
+  { ic: "◷", title: "Programme coordination", body: "At SWESTIC I combined accounting with coordinating about seven funded programmes, following them from planning to implementation with the director, field teams, funders and government offices." },
+  { ic: "◈", title: "Budget vs actual", body: "Programme-wise expenditure monitoring, budget-versus-actual reviews and fund-utilisation tracking, so programme leaders see where funds stand and what needs action next." },
+  { ic: "▤", title: "Statutory and SEZ reporting", body: "Purchase and sales invoice reporting to the SEZ office, monthly, quarterly and annual tax-report submissions, licence applications and renewals, and government follow-up." },
+  { ic: "⚙", title: "Procurement with purpose", body: "Quotation sourcing, comparison and verification, purchase requisitions and purchase orders, vendor documentation and payment follow-up, matched to the real business need." },
+  { ic: "❋", title: "CSR and global teams", body: "CSR initiatives with fund allocation tracked against the approved purpose and budget, plus training programmes and cross-cultural coordination with visiting global teams." },
 ];
 
 // Text between ** ** is shown in bold.
 export const JOBS = [
   {
-    when: "May 2012 – Present", title: "HR, Administration, HRIS and Compensation", org: "CliniSys India Private Limited (formerly Atlas Development Corporation)",
+    when: "May 2012 – Present", title: "People Operations Specialist", org: "CliniSys India Private Limited (formerly Atlas Development Corporation)",
     points: [
-      "**People operations:** recruitment coordination, onboarding, employee records, leave, benefits, insurance, employee queries, performance reviews and separations.",
-      "**HRIS and analytics:** maintained and reviewed employee data in UKG, HiBob and related platforms; supported reporting, compensation analysis, **regional compensation audits**, salary benchmarking and annual reward and benefit cycles.",
-      "**Administration and facilities:** office operations, procurement, suppliers, housekeeping, workplace services and administrative budgets.",
-      "**Compliance and corporate change:** government departments, licences, renewals, statutory portals and SEZ records; supported the **acquisition and company-name transition**.",
-      "**Process and stakeholders:** documented procedures, trained users and implemented system and process improvements with US and global colleagues.",
+      "**Finance and accounts:** maintained cash book and ledger records; coordinated payment and receipt processes, supporting documents and follow-up.",
+      "**Procurement and budgets:** quotation collection, comparison and verification, purchase requisitions and **purchase orders**; monitored administrative budgets, vendor documentation and payments.",
+      "**SEZ and statutory reporting:** purchase and sales invoice reporting to the **SEZ office**; monthly, quarterly and annual **tax-report submissions** with supporting records.",
+      "**Government compliance:** licence applications and renewals, statutory portal updates and follow-up; supported the **acquisition and company-name transition**.",
+      "**Training, global teams and CSR:** coordinated training programmes and visiting global teams; supported CSR initiatives, tracking spending against the approved purpose and budget.",
+      "**Facilities and people operations:** office administration, housekeeping, suppliers, insurance and benefits, employee lifecycle and HRIS records.",
     ],
   },
   {
-    when: "Sep 2010 – May 2012", title: "Accountant", org: "Isha Outreach / Isha Foundation",
+    when: "Sep 2010 – May 2012", title: "Accountant", org: "Isha Outreach",
     points: [
-      "Handled daily accounting entries, **cash and fund-flow records**, supporting vouchers and financial documentation for funded and government-linked programmes.",
-      "Worked with programme managers on **budget proposals, expenditure monitoring**, financial reporting and audit preparation; supported project staff administration and compliance.",
+      "Maintained day-to-day accounting entries, **cash and fund-flow records** and vouchers for funded and government-linked programmes; supported **month-end closing, reconciliations and accrual documentation**.",
+      "Worked with programme managers on budget proposals, programme-wise expenditure monitoring and **budget-versus-actual reviews**; tracked fund utilisation and prepared financial reporting inputs and audit records.",
     ],
   },
   {
     when: "Oct 2007 – Sep 2010", title: "Accountant and Project Coordination", org: "SWESTIC (community-development NGO)",
     points: [
-      "Combined accounting with coordination of **15+ funded projects** covering tuberculosis, HIV/AIDS-related community services, women's self-help groups and community development.",
-      "Tracked project budgets, funding receipts, **fund utilisation**, payroll, quotations, expenditure evidence and audit records with the director and field teams.",
-      "Visited project locations and liaised with funders, government departments, hospitals and beneficiaries; supported staff training and stakeholder reporting.",
+      "Combined accounting with coordination of **about seven funded programmes** covering tuberculosis, HIV/AIDS-related community services, women's self-help groups and community development.",
+      "Monitored programme budgets, funding receipts, **fund utilisation**, payroll, quotations and expenditure evidence; supported month-end reviews, reconciliations, accrual records and budget-versus-actual tracking.",
+      "Visited project locations and liaised with funders, government departments, hospitals and beneficiaries; followed up implementation progress and stakeholder updates.",
     ],
   },
   {
     when: "Jun 2005 – Sep 2007", title: "Accountant", org: "Sivanandha Corporation (steel trading)",
     points: [
-      "Managed daybooks, cash flow, customer and supplier ledgers, collections, credit follow-up, payments, profit-and-loss records and banking for **200+ customers**.",
-      "Administered salary and weekly wage records; maintained inventory, vouchers, bills, audit documentation and sales/service tax records.",
+      "Maintained daybooks, cash and bank records, customer and supplier ledgers, collections and profit-and-loss information for **200+ customers**; supported reconciliations and **month-end financial closing**.",
+      "Handled salary and weekly wage records, inventory, vouchers and bills; tracked expenses and assisted with audit and sales/service tax records.",
       "Introduced **Tally-based accounting and stock records** alongside manual controls; coordinated custom steel-cutting orders through production and dispatch verification.",
     ],
   },
@@ -129,21 +130,21 @@ export const JOBS = [
 export const CASES = [
   {
     tag: "Fund utilisation", title: "Coordinating funds with community delivery", chart: true,
-    problem: "15+ funded projects (TB, HIV/AIDS-related services, women's self-help groups and community development) needed field delivery and accountability to funders and government.",
-    approach: "I combined accounting with programme coordination: tracking budgets, funding receipts, fund utilisation, payroll, quotations and audit evidence, and liaising with the director, field teams, hospitals, funders and government departments.",
-    result: "Financial documentation and project follow-up stayed connected to what was happening on the ground, from planning to implementation.", todo: "",
+    problem: "About seven funded programmes (TB, HIV/AIDS-related services, women's self-help groups and community development) needed field delivery and accountability to funders and government.",
+    approach: "I combined accounting with programme coordination: monitoring budgets, funding receipts and fund utilisation, running month-end reviews and budget-versus-actual tracking, and liaising with the director, field teams, hospitals, funders and government departments.",
+    result: "Financial records and project follow-up stayed connected to what was happening on the ground, from planning to implementation.", todo: "",
   },
   {
     tag: "Financial controls", title: "Bringing control to a steel-trading business",
     problem: "Customer orders, inventory, cash, credit, supplier activity and wages all had to line up for a business serving 200+ customers.",
-    approach: "I managed daybooks, ledgers, collections, payments, banking and wage records, introduced Tally-based accounting and stock records alongside manual controls, and followed custom steel-cutting orders through production and dispatch.",
+    approach: "I maintained daybooks, cash and bank records and ledgers, supported reconciliations and month-end closing, introduced Tally-based accounting and stock records alongside manual controls, and followed custom orders through production and dispatch.",
     result: "A more structured way to track accounts and inventory that supported day-to-day commercial decisions.", todo: "",
   },
   {
-    tag: "People, systems and change", title: "Keeping people data reliable through change",
-    problem: "Through an acquisition and company-name change, employee records, benefits, compliance and compensation data had to stay accurate for local and global teams.",
-    approach: "I maintained employee data in UKG and HiBob, supported compensation analysis, regional compensation audits and salary benchmarking, handled statutory and SEZ documentation, and trained users on improved processes.",
-    result: "A consistent coordination point through organisational change, and data that US and global colleagues could rely on.", todo: "",
+    tag: "Statutory reporting", title: "Keeping SEZ and tax reporting on time",
+    problem: "As a Special Economic Zone unit going through an acquisition and company-name change, the business had to keep invoice reporting, tax submissions and licences current with several government offices.",
+    approach: "I coordinated purchase and sales invoice reporting to the SEZ office, monthly, quarterly and annual tax-report submissions with the relevant teams, and licence applications and renewals, keeping supporting records for each.",
+    result: "Submissions and renewals tracked to their deadlines, with records ready for review throughout the company transition.", todo: "",
   },
 ];
 
@@ -164,42 +165,42 @@ export const PLAN = [
   { when: "90 days", body: "Simplify the process: reusable templates, a data-quality check Programme Managers can run themselves, and a concise monthly leadership report." },
 ];
 
-// Preset interview answers, drawn from the resume and cover letter. Review with Raji so they're in her own voice.
+// Preset interview answers, drawn from the resume. Review with Raji so they're in her own voice.
 export const QA: [string, string][] = [
   ["How do you keep a programme on budget?",
-   "I treat a budget as a working control, not a one-off number. At SWESTIC I ran the finance side of 15+ funded projects: **budgets, funding receipts, fund utilisation**, payroll, quotations and audit evidence, while coordinating delivery with the director and field teams. At Isha Outreach I worked with programme managers on budget proposals and expenditure monitoring. The result each time: spending traceable to the plan, variances followed up early, and leaders knowing exactly where funds stand."],
+   "I treat a budget as a working control, not a one-off number. At SWESTIC I ran the finance side of about seven funded programmes: **budgets, funding receipts, fund utilisation** and expenditure evidence, with month-end reviews and budget-versus-actual tracking. At Isha Outreach I did programme-wise expenditure monitoring and budget-versus-actual reviews with programme managers. The result each time: spending traceable to the plan, variances followed up early, and leaders knowing exactly where funds stand."],
+  ["Have you handled month-end close and accruals?",
+   "Yes, across my accounting roles. At Sivanandha Corporation I supported **month-end financial closing** and periodic reconciliations for a business with 200+ customers. At SWESTIC and Isha Outreach I supported month-end reviews, **account reconciliations and accrual documentation**, and organised records for audit. Today at CliniSys I keep the cash book and ledgers and coordinate payments, receipts and periodic tax reports."],
   ["Why a Sustainability Finance PMO role?",
-   "Because it brings together the three things I have done for 20 years: **control the money, track the work and keep people aligned**. I have managed accounts and audits, coordinated funded projects from planning to implementation, and worked with US and global teams on data and reporting. A Finance PMO in Sustainability needs exactly that discipline, and it is work where getting the numbers right also supports environmental and social outcomes."],
+   "Because it brings together what I have done for 20 years: **control the money, track the work and keep people aligned**, for organisations that make a difference to people's lives. I have worked in community health programmes, CSR initiatives and healthcare technology. A Finance PMO in Sustainability lets me apply that financial discipline to programmes with a lasting social and environmental impact."],
   ["What makes you ready for a Finance PMO role?",
-   "Two decades of doing its core work. **The money:** daily accounts, ledgers, profit-and-loss records, banking, payroll and audit files for a business with 200+ customers. **The projects:** 15+ funded projects tracked against budgets from planning to implementation. **The people:** funders, government departments, hospitals, and US and global colleagues at CliniSys. Systems and templates differ between organisations; the discipline of accurate records, early escalation and follow-through is what I bring to all of them."],
+   "Two decades of doing its core work. **The money:** cash book, ledgers, month-end closing, accruals and reconciliations. **The projects:** funded programmes tracked against budgets from planning to implementation, with budget-versus-actual reviews. **The compliance:** SEZ invoice reporting, periodic tax submissions and licences. **The people:** funders, government departments and US and global colleagues. The discipline of accurate records, early escalation and follow-through is what I bring to all of them."],
   ["How do you coordinate across many stakeholders?",
-   "I have done it in very different settings: directors, field teams, hospitals, government departments, funders and beneficiaries at SWESTIC, and **US and global colleagues** at CliniSys. The method stays the same. I agree what is needed, write it down, give every action an owner and a date, and escalate early when something slips, so nobody is surprised at review time."],
+   "I have done it in very different settings: directors, field teams, hospitals, government departments, funders and beneficiaries at SWESTIC, and SEZ and government offices, vendors and **US and global colleagues** at CliniSys. The method stays the same. I agree what is needed, write it down, give every action an owner and a date, and escalate early when something slips, so nobody is surprised at review time."],
   ["What tools do you use?",
-   "**Tally ERP 9, UKG, HiBob, IBM Cognos and Salesforce**, plus applicant tracking systems and HR, payroll and government compliance portals. Over my career I have moved from accounting software to statutory portals to global HR platforms, and trained users each time we introduced a new process. Any ERP or procurement platform, SAP and Coupa included, runs on the same principles: clean data, clear approvals and an audit trail."],
-  ["How have you handled organisational change?",
-   "I joined Atlas Development Corporation in 2012 and was a steady point of coordination through its **acquisition and company-name change** to CliniSys India. I managed the documentation and regulatory follow-through, kept licences and statutory records current, and kept employee records and benefits consistent while the organisation changed around us."],
+   "**Tally ERP 9, Microsoft Excel and PowerPoint** for accounts and reporting, plus UKG, HiBob, IBM Cognos, Salesforce, Team Tailor and government compliance portals. I am also pursuing an MBA in Business Analytics. Any ERP or procurement platform, SAP and Coupa included, runs on the same principles: clean data, clear approvals and an audit trail."],
 ];
 
 export const SKILLS = [
-  { title: "Finance and controls", tags: ["Accounting and financial controls", "Cash and fund flow", "Budgets and expenditure", "Payroll, wages and benefits", "Audits and records"] },
-  { title: "Coordination and compliance", tags: ["NGO project coordination", "Procurement, vendors and facilities", "Government portals and licences", "SEZ records", "Process improvement and training"] },
-  { title: "People, analytics and systems", tags: ["Employee lifecycle", "HRIS data", "Compensation analytics", "Salary benchmarking", "Tally ERP 9", "UKG", "HiBob", "IBM Cognos", "Salesforce", "ATS platforms"] },
+  { title: "Finance and accounts", tags: ["Cash book and ledgers", "Payments and receipts", "Month-end closing support", "Accruals and reconciliations", "Budget vs actual", "Fund utilisation and reporting", "Audit documentation"] },
+  { title: "Compliance and procurement", tags: ["SEZ invoice reporting", "Monthly, quarterly and annual tax reports", "Licence applications and renewals", "Quotations and purchase orders", "Vendor management"] },
+  { title: "Coordination and systems", tags: ["Project coordination", "CSR budget coordination", "Training and global teams", "Tally ERP 9", "Excel", "PowerPoint", "UKG", "HiBob", "IBM Cognos", "Salesforce", "Team Tailor"] },
 ];
 // How she works, shown beside the skills.
 export const WAYS = ["Every action has an owner", "Early escalation", "Audit-ready records", "Clear leadership updates", "Process improvement"];
 
 export const EDUCATION = [
+  ["MBA, Business Analytics (pursuing)", "Manipal University Jaipur"],
   ["MBA, Human Resource Management", "Annamalai University"],
   ["B.Sc. Mathematics", "Madurai Kamaraj University"],
   ["Know Your Numbers: accounting, finance and taxation", "Professional learning"],
   ["Business English Certificate (Vantage)", "Cambridge BEC"],
-  ["Diploma in Cooperative Management", "DCM"],
-  ["Diploma in Office Automation", "DOA"],
+  ["Diplomas: Cooperative Management · Office Automation", "DCM · DOA"],
 ];
 
 // Downloadable documents in /public (generated by scripts/generate_docs.py).
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 export const DOCS = {
-  resume: { href: `${BASE}/Rajeswari_Govindhan_Resume.pdf`, label: "Download resume", meta: "PDF · 2 pages" },
-  cover: { href: `${BASE}/Rajeswari_Govindhan_Cover_Letter.pdf`, label: "Cover letter", meta: "PDF · 2 pages · Associate Lead – Finance PMO" },
+  resume: { href: `${BASE}/Rajeswari_Govindhan_Resume.pdf`, label: "Download resume", meta: "PDF · 3 pages" },
+  cover: { href: `${BASE}/Rajeswari_Govindhan_Cover_Letter.pdf`, label: "Cover letter", meta: "PDF · 1 page · Associate Lead – Finance PMO" },
 };

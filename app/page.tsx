@@ -30,10 +30,10 @@ export default function Page() {
           <div className="hero-text">
             <Reveal variant="fade"><div className="chip"><span className="dot" />Open to Associate Lead · Finance PMO · Sustainability</div></Reveal>
             <Scramble as="h1" onMount delay={0.2} speed={0.8} text="Rajeswari" grad="Govindhan" className="name" />
-            <Reveal delay={1.2}><p className="role">Finance <i>·</i> Programme coordination <i>·</i> People ops <i>·</i> HRIS</p></Reveal>
+            <Reveal delay={1.2}><p className="role">Finance &amp; Accounts <i>·</i> Financial Reporting <i>·</i> Project Coordination</p></Reveal>
             <Reveal delay={1.4}><p className="tagline">Turning complex data into <span className="grad">clear decisions.</span></p></Reveal>
             <Typed />
-            <Reveal delay={1.6}><p className="lede">Twenty years across accounting, NGO programme coordination, people operations, compliance and HRIS. I turn scattered inputs into reliable information, keep funds and actions traceable, and help leaders focus on outcomes.</p></Reveal>
+            <Reveal delay={1.6}><p className="lede">Twenty years across accounting, budgeting, month-end closing, procurement, project coordination and statutory compliance. I turn scattered inputs into reliable financial information, keep funds and actions traceable, and help leaders focus on outcomes.</p></Reveal>
             <Reveal delay={1.8}>
               <div className="btns">
                 <a className="btn primary" href="#cases">View case studies →</a>
@@ -212,7 +212,7 @@ export default function Page() {
         </section>
       </main>
 
-      <footer>© {new Date().getFullYear()} Rajeswari Govindhan · Chennai, India</footer>
+      <footer>© {new Date().getFullYear()} Rajeswari Govindhan · Dindigul, Tamil Nadu, India</footer>
     </>
   );
 }

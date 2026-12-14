@@ -8,9 +8,9 @@ const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--f-mono", display:
 const serif = Fraunces({ subsets: ["latin"], variable: "--f-serif", display: "swap" });
 
 export const metadata: Metadata = {
-  title: "Rajeswari Govindhan · Finance, PMO and Analytics",
+  title: "Rajeswari Govindhan · Finance & Accounts, Finance PMO",
   description:
-    "Rajeswari Govindhan: 20+ years across accounting, NGO programme coordination, people operations and HRIS & analytics. Making funds, actions and information traceable for sustainability programmes.",
+    "Rajeswari Govindhan: 20+ years in finance and accounts, financial reporting, budget and cost tracking, and project coordination. Making funds, actions and information traceable for sustainability programmes.",
 };
 
 // Applies the saved theme before first paint so there is no flash of the default theme.
